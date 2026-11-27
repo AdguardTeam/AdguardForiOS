@@ -1,8 +1,8 @@
 /* (AEService) The default message for an unknown error. */
-"support_unexpected_error" = "Ein unerwarteter Fehler ist aufgetreten. Wenden Sie sich bitte an das Support-Team.";
+"support_unexpected_error" = "Ein unerwarteter Fehler ist aufgetreten. Bitte kontaktiere den Support.";
 
 /* (AESFilterConverter) Error occured when checking of the result from JSON converter. */
-"support_rule_converting_error" = "Regeln können nicht konvertiert werden. Ein unerwarteter Fehler ist aufgetreten. Bitte kontaktieren Sie das Support-Team.";
+"support_rule_converting_error" = "Regeln konnten aufgrund eines unerwarteten Fehlers nicht konvertiert werden. Bitte kontaktiere den Support.";
 
 /* (AEService) Service errors descriptions */
 "json_converting_error" = "Konverter kann ins JSON-Format nicht initialisiert werden.";
@@ -23,22 +23,22 @@
 "something_went_wrong_title" = "Ein Problem ist aufgetreten";
 
 /* Unknown error desription */
-"unknown_error_description" = "Bitte melden Sie diesen Fehler dem Support.";
+"unknown_error_description" = "Bitte melde diesen Fehler dem Support.";
 
 /* (AEService) Service errors descriptions */
-"safari_filters_loading_error" = "Filter konnten nicht in Safari geladen werden. Ihre letzten Änderungen wurden nicht übernommen.";
+"safari_filters_loading_error" = "Filter konnten nicht in Safari geladen werden. Deine letzten Änderungen wurden nicht übernommen.";
 
 /* (AppDegelate) Alert message. When converting rules process finished in foreground updating. */
-"load_to_safari_error" = "Filter konnten nicht in Safari geladen werden. Versuchen Sie, Ihre Regeln und die Positivliste zu löschen, oder ändern die verwendeten Filter.";
+"load_to_safari_error" = "Filter konnten nicht in Safari geladen werden. Versuche, deine Regeln und die Freigabeliste zu leeren oder andere Filter auszuwählen.";
 
 /* NO Button caption in alert */
 "common_action_no" = "Nein";
 
 /* Main Controller. Inverted whitelist cell caption */
-"inverted_whitelist_title" = "Positivliste (invertiert)";
+"inverted_whitelist_title" = "Freigabeliste (invertiert)";
 
 /* (MainPageController) Text to indicate changes processing */
-"applying_changes" = "Änderungen werden übernommen …";
+"applying_changes" = "Änderungen werden übernommen...";
 
 /* (MainPageController) Text for seconds units (ms) milliseconds */
 "ms_unit" = "%@ ms";
@@ -80,7 +80,7 @@
 "user_filter_title" = "Benutzerregeln";
 
 /* (User Filter Screen) User Filter input helper */
-"user_filter_helper" = "Geben Sie Ihre eigenen Regeln hier ein (getrennt durch Zeilenumbrüche)";
+"user_filter_helper" = "Gib deine eigenen Regeln hier ein, getrennt durch Zeilenumbrüche";
 
 /* YES Button caption in alert */
 "common_action_yes" = "Ja";
@@ -122,19 +122,40 @@
 "license_delete_account_title" = "Konto löschen";
 
 /* (DeleteAccountBottomAlertController) Delete account description */
-"delete_account_description_format" = "Sie werden zu den AdGuard-Kontoeinstellungen weitergeleitet, um die Löschung zu bestätigen<br><br>Nach dem Löschen Ihres Kontos ist eine Anmeldung mit dieser E-Mail-Adresse nicht mehr möglich";
+"delete_account_description_format" = "Du wirst zu deinen AdGuard-Kontoeinstellungen weitergeleitet, um die Löschung zu bestätigen<br><br>Nachdem du dein Konto gelöscht hast, kannst du dich mit deiner E-Mail-Adresse nicht mehr anmelden";
 
 /* (GetProTableController) upgrade button title for lifetime license */
 "upgrade_lifetime_button_title" = "Kaufen";
 
 /* (GetProTableController) missing purchase alert message */
-"upgrade_missing_purchase_message" = "Keine Abonnementpläne verfügbar. Bitte überprüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.";
+"upgrade_missing_purchase_message" = "Keine Abonnementpläne verfügbar. Bitte überprüfe deine Internetverbindung und versuche es erneut.";
+
+/* (LicenseProductChoiceCell) title of the fixed introductory offer banner creative */
+"intro_offer_banner_title" = "Black Friday 2026";
+
+/* (LicenseProductChoiceCell) message of the fixed introductory offer banner creative */
+"intro_offer_banner_message" = "50% Rabatt im ersten Jahr! Für Jahresabos";
+
+/* (FreeLicenseStateTableViewModel) subscribe button title when a paid intro offer is active */
+"intro_offer_button_title" = "Abonnieren";
+
+/* (FreeLicenseStateTableViewModel) subscribe button secondary text when a paid intro offer is active, e.g. '$0.99 for 1 month, then $29.99/year' */
+"intro_offer_button_secondary_format" = "%@, danach %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary for a free trial, e.g. '7 days free' */
+"intro_offer_summary_free_trial_format" = "%@ kostenlos";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid up front, e.g. '$2.99 for 1 month' */
+"intro_offer_summary_pay_up_front_format" = "%@ für %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid as you go, e.g. '$0.99 per 1 month for 3 periods' */
+"intro_offer_summary_pay_as_you_go_format" = "%@ pro %@ für %d Abrechnungszeiträume";
 
 /* (LoginController) lost password button title */
 "lost_password" = "Passwort vergessen?";
 
 /* (SignInController) user not found message */
-"user_not_found_message" = "Es wurde kein Benutzer mit dieser E-Mail-Adresse gefunden. Bitte melden Sie sich zuerst bei %@ an.";
+"user_not_found_message" = "Kein Konto für diese E-Mail-Adresse gefunden. Registriere dich zuerst bei %@.";
 
 /* (SignInController) SignIn via AdGuard account title */
 "sign_in_via_adguard_title" = "AdGuard-Konto verwenden";
@@ -149,19 +170,19 @@
 "sign_in_via_facebook_title" = "Mit Facebook anmelden";
 
 /* (AEUIGetProViewController) message that appears if the account has expired */
-"premium_expired_message" = "Ihr Premium-Account ist abgelaufen";
+"premium_expired_message" = "Dein Premium-Konto ist abgelaufen";
 
 /* (AEUIGetProViewController) title of the message that appears if the account has expired */
 "premium_expired_title" = "Achtung";
 
 /* (AEUIGetProViewController) message that appears if the account is not premium */
-"not_premium_message" = "Sie haben sich erfolgreich in Ihrem AdGuard-Konto angemeldet, aber es gibt keine Lizenzschlüssel da, mit denen Sie die Premium-Version aktivieren können.";
+"not_premium_message" = "Anmeldung im AdGuard-Konto erfolgreich. Es wurde jedoch kein Lizenzschlüssel gefunden, mit dem du die Premium-Version aktivieren kannst.";
 
 /* (AEUIGetProViewController) message that appears when the user successfully logs in */
-"login_success_message" = "Sie haben sich erfolgreich in Ihrem AdGuard-Konto angemeldet! Die Premium-Version von AdGuard für iOS wurde aktiviert.";
+"login_success_message" = "Anmeldung im AdGuard-Konto erfolgreich. Du hast die Premium-Version von AdGuard für iOS aktiviert.";
 
 /* (AEUIGetProViewController) message that appears when the user successfully logs in but all premium keys have expired */
-"login_premium_expired_message" = "Sie haben sich erfolgreich in Ihrem AdGuard-Konto angemeldet, aber die Lizenzschlüssel, mit denen Sie die Premium-Version aktivieren können, sind abgelaufen.";
+"login_premium_expired_message" = "Anmeldung im AdGuard-Konto erfolgreich. Die Lizenzschlüssel, mit denen du die Premium-Version aktivieren kannst, sind jedoch abgelaufen.";
 
 /* (AEUIGetProViewController) message that appears when an error occurred during purchase restoring */
 "restore_purchases_failure_message" = "Ein Fehler ist beim Wiederherstellen des Kaufs aufgetreten.";
@@ -173,10 +194,10 @@
 "nothing_to_restore_message" = "Keine Einkäufe zum Wiederherstellen";
 
 /* (AEUIGetProViewController) message that appears when the purchase is successful */
-"purchase_success_message" = "Dein Kauf wurde erfolgreich abgeschlossen! Die Premiumversion von AdGuard für iOS wurde aktiviert.";
+"purchase_success_message" = "Dein Kauf wurde erfolgreich abgeschlossen! Die Premium-Version von AdGuard für iOS wurde aktiviert.";
 
 /* (AEUIGetProViewController) message that appears when an error occurred during purchase */
-"purchase_failure_message" = "Bei der Verarbeitung Ihres Kaufs ist ein Fehler aufgetreten";
+"purchase_failure_message" = "Bei der Verarbeitung deines Kaufs ist ein Fehler aufgetreten.";
 
 /* (GroupsController) Custom filter group name */
 "custom_group_name" = "Benutzerdefiniert";
@@ -188,19 +209,19 @@
 "filter_date_format" = "Filter aktualisiert: %@";
 
 /* (UserFilterController) blacklist description format */
-"blacklist_text_format" = "Geben Sie Ihre eigenen Regeln hier ein.<br>Lesen Sie diesen <a href=\"%@\">Hinweis über die Regel-Syntax</a>.";
+"blacklist_text_format" = "Du kannst hier eigene Regeln hinzufügen.<br>Lies diesen <a href=\"%@\">Hinweis zur Regelsyntax</a>.";
 
 /* (UserFilterController) whitelist description */
-"whitelist_text" = "Bitte Domainnamen hier eingeben. AdGuard wird dort keine Werbung filtern und alle anderen Einstellungen ignorieren.";
+"whitelist_text" = "Gib hier die Domains ein, die AdGuard nicht filtern soll. Diese Liste hat Vorrang vor anderen Einstellungen.";
 
 /* (UserFilterController) inverted whitelist description */
-"inverted_whitelist_text" = "Geben Sie die Domainnamen hier ein. AdGuard aktiviert die Filterung in Safari nur für diese Websites.";
+"inverted_whitelist_text" = "Gib hier die Domainnamen ein. AdGuard aktiviert die Filterung in Safari nur für diese Websites.";
 
 /* (UserFilterController) dns whitelist description */
-"dns_whitelist_text" = "Geben Sie hier die Domain-Namen ein, getrennt durch Zeilenumbrüche. AdGuard lässt alle Verbindungen zu diesen Domains zu.";
+"dns_whitelist_text" = "Gib hier die Domainnamen ein, getrennt durch Zeilenumbrüche. AdGuard lässt alle Verbindungen zu diesen Domains zu.";
 
 /* (UserFilterController) dns blocklist description */
-"dns_blacklist_text_format" = "Diese Sperrliste unterstützt <a href=\"%@\">AdGuard's DNS-Syntax</a>. Geben Sie hier die durch Zeilenumbrüche getrennten Regeln ein. AdGuard sperrt alle Verbindungen zu Domains, die diesen Regeln entsprechen.";
+"dns_blacklist_text_format" = "Diese Blockliste unterstützt die <a href=\"%@\">DNS-Syntax von AdGuard</a>. Gib hier deine Regeln zeilenweise ein. AdGuard blockiert alle Verbindungen zu Domains, die diesen Regeln entsprechen.";
 
 /* (MainController) message that appers when filters updating */
 "update_filter_start_message" = "Wird aktualisiert …";
@@ -218,7 +239,7 @@
 "add_whitelist_domain_placeholder" = "example.org";
 
 /* (UserFilterController) add wifi name placeholder */
-"add_wifi_name_placeholder" = "Ihr WLAN-Name";
+"add_wifi_name_placeholder" = "Dein WLAN-Name";
 
 /* (UserFilterController) add blacklist rule caption */
 "add_blacklist_rule_caption" = "Regel:";
@@ -230,7 +251,7 @@
 "add_wifi_name_caption" = "Name:";
 
 /* (AESupport) Alert message if user have no e-mail account on device */
-"bug_report_sending_error" = "Es kann kein Fehlerreport gesendet werden. Möglicherweise ist keine E-Mail-Adresse auf Ihrem Gerät eingerichtet.";
+"bug_report_sending_error" = "Fehlerbericht konnte nicht gesendet werden. Möglicherweise ist auf deinem Gerät kein E-Mail-Konto eingerichtet.";
 
 /* (MainController) Error on check filter uspdates */
 "filter_updates_error" = "Fehler beim Aktualisieren des Filters";
@@ -278,19 +299,19 @@
 "doq_protocol" = "DNS-over-QUIC";
 
 /* GetProController - confirm logout text */
-"confirm_logout_text" = "Möchten Sie sich wirklich abmelden?";
+"confirm_logout_text" = "Möchtest du dich wirklich abmelden?";
 
 /* (APVPNManager)  PRO version. Error, which may occur in DNS Filtering module. When user turns on DNS Filtering functionality. */
-"support_vpn_configuration_problem" = "Es besteht ein Problem mit der VPN-Konfiguration. Kontaktieren Sie bitte den AdGuard-Support.";
+"support_vpn_configuration_problem" = "Bei der VPN-Konfiguration ist ein Problem aufgetreten. Kontaktiere bitte unser Support-Team.";
 
 /* login error message */
 "login_error_message" = "Beim Anmelden ist ein Fehler aufgetreten";
 
 /* purchase secription format */
-"purchase_description_format" = "Über das AdGuard-Abonnement:<br><br>• Die Zahlung wird Ihrem iTunes-Konto bei der Kaufbestätigung belastet.<br><br>• Das Abonnement verlängert sich automatisch, wenn die automatische Verlängerung nicht mindestens 24 Stunden vor Ablauf des aktuellen Zeitraums deaktiviert wird. <br><br>- Die Gebühr für die Verlängerung des Abonnements wird Ihrem iTunes-Konto innerhalb von 24 Stunden nach Ablauf des aktuellen Zeitraums belastet.<br><br>- Sie können Ihr Abonnement verwalten und die automatische Verlängerung in Ihren Kontoeinstellungen nach dem Kauf ausschalten.<br><br>AdGuard <a href=%2$@>Nutzungsbedingungen</a> und <a href=%1$@>Datenschutzerklärung</a>";
+"purchase_description_format" = "AdGuard-Abonnementbedingungen<br><br>• Die Zahlung wird deinem iTunes-Konto bei der Kaufbestätigung belastet.<br><br>• Das Abonnement verlängert sich automatisch, wenn die automatische Verlängerung nicht mindestens 24 Stunden vor Ablauf des aktuellen Zeitraums deaktiviert wird.<br><br>• Die Gebühr für die Verlängerung des Abonnements wird deinem iTunes-Konto innerhalb von 24 Stunden nach Ablauf des aktuellen Zeitraums belastet.<br><br>• Du kannst dein Abonnement nach dem Kauf in deinen Kontoeinstellungen verwalten und die automatische Verlängerung deaktivieren.<br><br>AdGuard <a href=%2$@>Endbenutzer-Lizenzvertrag</a> und <a href=%1$@>Datenschutzerklärung</a>";
 
 /* lifetime purchase secription format */
-"lifetime_purchase_description_format" = "<a href=%2$@>Nutzungsbedingungen</a> und <a href=%1$@>Datenschutzerklärung</a>";
+"lifetime_purchase_description_format" = "AdGuards <a href=%2$@>EULA</a> und <a href=%1$@>Datenschutzerklärung</a>";
 
 /* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
 "common_action_ok" = "OK";
@@ -302,7 +323,7 @@
 "vpn_confirm_title" = "Ein VPN wird erstellt";
 
 /* DnsSettingsController - alert message. This message is shown when the user first starts the VPN. */
-"vpn_confirm_message" = "VPN ist erforderlich, um benutzerdefinierte DNS-Einstellungen einzurichten. Das erstellte VPN ist lokal, was bedeutet, dass Ihr Datenverkehr nicht über irgendwelche Server geleitet wird. Wir sammeln keine Daten, wenn Sie dieses VPN-Profil benutzen.";
+"vpn_confirm_message" = "Um eigene DNS-Einstellungen festzulegen, wird ein VPN benötigt. Dieses VPN ist lokal: Dein Datenverkehr wird nicht über Server geleitet.\nWir erfassen keine Daten, wenn du dieses VPN-Profil nutzt.";
 
 /* this message is shown during the login on the license screen */
 "loading_message" = "Bitte warten …";
@@ -347,7 +368,7 @@
 "cb_screen_content_blockers_security_name" = "Sicherheit";
 
 /* (AdvancedSettingsController) Restart when network changes error */
-"general_settings_restart_tunnel_error" = "Sie müssen zuerst VPN aktivieren";
+"general_settings_restart_tunnel_error" = "Du musst zuerst VPN aktivieren";
 
 /* (AdvancedSettingsController) Reset statistics title */
 "reset_stat_title" = "Statistiken zurücksetzen";
@@ -365,13 +386,13 @@
 "remove_vpn_profile_title" = "VPN-Profil entfernen";
 
 /* (AdvancedSettingsController) Delete Vpn profile message */
-"delete_vpn_profile_message" = "Möchten Sie Ihr VPN-Profil wirklich löschen und den DNS-Schutz deaktivieren?";
+"delete_vpn_profile_message" = "Möchtest du dein VPN-Profil wirklich löschen und den DNS-Schutz deaktivieren?";
 
 /* (AdvancedSettingsController) Remove Vpn profile error title */
 "remove_vpn_profile_error_title" = "Ein Fehler ist aufgetreten";
 
 /* (AdvancedSettingsController) Remove Vpn profile error message */
-"remove_vpn_profile_error_message" = "Beim Löschen Ihres VPN-Profils ist ein Problem aufgetreten";
+"remove_vpn_profile_error_message" = "Beim Löschen deines VPN-Profils ist ein Problem aufgetreten";
 
 /* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when enabled  */
 "enabled_current_content_blocker_state_label" = "%@ Regeln werden verwendet";
@@ -386,19 +407,19 @@
 "update_current_state_label" = "Wird in Safari geladen …";
 
 /* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when over limited  */
-"over_limit_current_state_label" = "Die Obergrenze von %1$@ Regeln ist erreicht. Die App funktioniert möglicherweise nicht richtig. Bitte deaktivieren Sie die zusätzlichen Regeln. Derzeit werden %2$@ aus %3$@ Regeln verwendet; %4$@ Regeln sind deaktiviert.";
+"over_limit_current_state_label" = "Das Limit von %1$@ Regeln ist erreicht. Die App funktioniert möglicherweise nicht korrekt. Bitte deaktiviere die zusätzlichen Regeln. Derzeit werden %2$@ von %3$@ Regeln verwendet; %4$@ Regeln sind deaktiviert.";
 
 /* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when failed updating */
 "failed_updating_current_state_label" = "Filter wurden nicht aktualisiert";
 
 /* (GetProController) login error message text */
-"login_max_computers_exceeded" = "Diese Lizenz wurde für die maximale Anzahl von Geräten aktiviert.\nSie können die Lizenz von unbenutzten Geräten in Ihrem persönlichen Konto auf der Website adguard.com aufheben.";
+"login_max_computers_exceeded" = "Diese Lizenz wurde auf der maximal zulässigen Anzahl von Geräten aktiviert.\nDu kannst die Lizenz in deinem Konto auf adguard.com von ungenutzten Geräten trennen";
 
 /* (Action Extension - ActionViewController) An error which occurs if the action extension is launched before the main Adguard app. */
-"action_extension_no_configuration_message_format" = "Bevor Sie diese Aktionserweiterung nutzen können, muss %1$@ eine Ersteinrichtung durchführen. Starten Sie die Hauptanwendung %2$@, um dies zu ermöglichen.";
+"action_extension_no_configuration_message_format" = "Um diese Aktionserweiterung zu verwenden, muss %1$@ zuerst eingerichtet werden. Starte die Haupt-App %2$@, um dies zu ermöglichen.";
 
 /* (Action Extension - AEAUIMainController) error occurs when content blocker is disabled. */
-"content_blocker_disabled_format" = "Beachten Sie, dass der Inhaltsblocker deaktiviert ist. Das bedeutet, dass Werbeeinblendungen unabhängig von den AdGuard-Einstellungen nicht gefiltert werden. Bitte aktivieren Sie den AdGuard-Inhaltsblocker in den Safari-Einstellungen, um die Filterung zu starten.";
+"content_blocker_disabled_format" = "Beachte, dass der Inhaltsblocker deaktiviert ist. Das bedeutet, dass Werbeanzeigen unabhängig von deinen AdGuard-Einstellungen nicht gefiltert werden. Bitte aktiviere den AdGuard-Inhaltsblocker in den Safari-Einstellungen, um die Filterung zu starten.";
 
 /* (Action Extension - ActionViewController) Can't obtain hostname when starting. */
 "hostname_obtaining_error" = "Der Hostname konnte nicht ermittelt werden. Möglicherweise wurde die Seite noch nicht geladen.";
@@ -407,13 +428,13 @@
 "assistant_launching_unable" = "Die Sicherheitsrichtlinie für diese Website erlaubt es nicht, den AdGuard-Assistenten zu starten.";
 
 /* (Action Extension - ActionViewController) Some errors when starting. */
-"support_error_safari_extension" = "Das Initialisieren der Safari-Aktionserweiterung ist fehlgeschlagen. Bitte wenden Sie sich an den AdGuard-Support, wenn dies erneut vorkommt.";
+"support_error_safari_extension" = "Beim Initialisieren der Safari-Aktionserweiterung ist ein unerwarteter Fehler aufgetreten. Bitte kontaktiere den AdGuard-Support, falls dies erneut vorkommt.";
 
 /* (APUIAdguardDNSController) PRO version. Alert title. On warning. */
 "common_warning_title" = "Warnhinweis";
 
 /* (Action Extension - AEAUIMainController) error occurs when try turn off filtration on site. */
-"filter_rules_maximum" = "Sie haben die maximale Anzahl der Filterregeln überschritten.";
+"filter_rules_maximum" = "Du hast die maximale Anzahl der Filterregeln überschritten.";
 
 /* (FiltersController) Enabled state in groups section */
 "on_state" = "Aktiviert";
@@ -422,13 +443,13 @@
 "off_state" = "Deaktiviert";
 
 /* (NewCustomFilterDetailedController) homepage string */
-"homepage_title" = "Startseite:";
+"homepage_title" = "Homepage:";
 
 /* (FilterDetailsController) delete filter title */
 "delete_filter_title" = "Filter entfernen";
 
 /* (FilterDetailsController) delete filter message */
-"delete_filter_message" = "Möchten Sie diesen Filter wirklich löschen?";
+"delete_filter_message" = "Möchtest du diesen Filter wirklich löschen?";
 
 /* (AboutViewController) current app version format */
 "about_version_format" = "Version %@";
@@ -479,13 +500,13 @@
 "wifi_data_description" = "DNS-Schutz im WLAN-Modus";
 
 /* (ListOfRulesModel) title for dns allowlist */
-"allowlist_title" = "Positivliste";
+"allowlist_title" = "Freigabeliste";
 
 /* (ListOfRulesModel) title safari Allowlist */
-"whitelist_title" = "Positivliste";
+"whitelist_title" = "Freigabeliste";
 
 /* (ListOfRulesModel) title for dns block list */
-"dns_blacklist_title" = "Sperrliste";
+"dns_blacklist_title" = "Blockliste";
 
 /* (ListOfRulesModel) title for safari user filter */
 "safari_userfilter_title" = "Safari-Benutzerregeln";
@@ -500,16 +521,16 @@
 "editor_safari_user_rules_description" = "Safari-Benutzerregeln hinzufügen";
 
 /* (UserRulesTableController) - description for allowlist rules in editor  */
-"editor_allowlist_rules_description" = "Benutzerdefinierte Positivlistenregeln hinzufügen";
+"editor_allowlist_rules_description" = "Eigene Freigabelistenregeln hinzufügen";
 
 /* (UserRulesTableController) - description for inverted allowlist rules in editor  */
-"editor_inverted_allowlist_rules_description" = "Benutzerdefinierte Regeln zur invertierten Positivliste hinzufügen";
+"editor_inverted_allowlist_rules_description" = "Eigene Regeln zur invertierten Freigabeliste hinzufügen";
 
 /* (UserRulesTableController) - description for DNS allowlist rules in editor  */
-"editor_dns_allowlist_rules_description" = "Benutzerdefinierte Regeln zur DNS-Positivliste hinzufügen";
+"editor_dns_allowlist_rules_description" = "Eigene Regeln zur DNS-Freigabeliste hinzufügen";
 
 /* (UserRulesTableController) - description for DNS blocklist rules in editor  */
-"editor_dns_blocklist_rules_description" = "Benutzerdefinierte Regeln zur DNS-Sperrliste hinzufügen";
+"editor_dns_blocklist_rules_description" = "Eigene Regeln zur DNS-Blockliste hinzufügen";
 
 /* (ListOfRulesModel) title for Clear button*/
 "common_clear" = "Leeren";
@@ -524,16 +545,16 @@
 "disabled" = "Deaktiviert";
 
 /*(LogRecord) "REMOVE FROM ALLOWLIST" button title */
-"remove_from_whitelist" = "Aus Positivliste entfernen";
+"remove_from_whitelist" = "Aus Freigabeliste entfernen";
 
 /*(LogRecord) "REMOVE FROM BLOCKLIST" button title */
-"remove_from_blacklist" = "Aus Sperrliste entfernen";
+"remove_from_blacklist" = "Aus Blockliste entfernen";
 
 /*(LogRecord) "ADD TO ALLOWLIST" button title */
-"add_to_whitelist" = "Zur Positivliste hinzufügen";
+"add_to_whitelist" = "Zur Freigabeliste hinzufügen";
 
 /*(LogRecord) "ADD TO BLOCKLIST" button title */
-"add_to_blacklist" = "Zur Sperrliste hinzufügen";
+"add_to_blacklist" = "Zur Blockliste hinzufügen";
 
 /*(GroupsController) Security description without premium  */
 "security_description" = "Ermöglicht das Sperren von Phishing-Websites und anderen gefährlichen Domains. Verfügbar für Premium-Nutzer";
@@ -626,13 +647,13 @@
 "language_specific_filters_group_description" = "Filterlisten, die auf Websites in bestimmten Sprachen ausgelegt sind";
 
 /* (OneSafariGroupFiltersModel) Custom filters group description */
-"custom_filters_group_description" = "Filterlisten, die Sie manuell hinzufügen";
+"custom_filters_group_description" = "Filterlisten, die du manuell hinzufügst";
 
 /* confirm reset lert text */
-"confirm_reset_text" = "Alle Einstellungen, einschließlich der Benutzerregeln, des DNS-Schutzes, der Schnittstellen- und Berechtigungseinstellungen, werden zurückgesetzt. Dieser Vorgang kann nicht widerrufen werden. Die Einstellungen zurücksetzen?";
+"confirm_reset_text" = "Alle Einstellungen, einschließlich Benutzerregeln, DNS-Schutz, Schnittstellen- und Autorisiereinstellungen, werden zurückgesetzt. Dieser Vorgang kann nicht rückgängig gemacht werden. Einstellungen zurücksetzen?";
 
 /* (DnsLogContainerController) reset activity log title */
-"reset_activity_title" = "Aktivitätsprotokoll zurücksetzen\n";
+"reset_activity_title" = "Aktivitätsprotokoll zurücksetzen";
 
 /* (DnsLogContainerController) reset activity log message */
 "reset_activity_message" = "Alle Aktivitätsaufzeichnungen werden gelöscht!";
@@ -662,7 +683,7 @@
 "converting_rules" = "Regeln werden konvertiert …";
 
 /*(NewCustomFilterDetailsController) title for new custom filter */
-"new_filter_title" = "Neuer benutzerdefinierter Filter";
+"new_filter_title" = "Neuer eigener Filter";
 
 /*(NewCustomFilterDetailsController) title for new dns filter */
 "new_dns_filter_title" = "Neuer DNS-Filter";
@@ -701,10 +722,10 @@
 "whotrackme_message" = "Diese Informationen wurden vom WhoTrackMe.com-Dienst geladen";
 
 /*(DnsRequestDetailsController) action title for info alert  */
-"common_action_more" = "Weiter";
+"common_action_more" = "Mehr";
 
 /*(DnsFiltersController) action title adding existing filter  */
-"filter_exists" = "Sie haben versucht, einen doppelten Filter hinzuzufügen. Dieser Filter ist bereits auf der Liste.\n";
+"filter_exists" = "Du hast versucht, einen doppelten Filter hinzuzufügen. Dieser Filter ist bereits auf der Liste.";
 
 /*(DnsFiltersController) DNS filters number title */
 "dns_filters_number_title" = "%@ Regeln sind aktiviert";
@@ -719,16 +740,16 @@
 "safari_filters_stale_notification_title" = "Es kann Werbung erscheinen";
 
 /*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body */
-"safari_filters_stale_notification_body" = "Öffnen Sie AdGuard, um Filter zu aktualisieren und neue Werbung zu blockieren";
+"safari_filters_stale_notification_body" = "Öffne AdGuard, um deine Filter zu aktualisieren und neue Werbung zu blockieren";
 
 /*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body for Pro */
-"safari_filters_stale_notification_body_pro" = "Öffnen Sie AdGuard Pro, um Filter zu aktualisieren und neue Werbung zu blockieren";
+"safari_filters_stale_notification_body_pro" = "Öffne AdGuard Pro, um deine Filter zu aktualisieren und neue Werbung zu blockieren";
 
 /* (DnsFiltersTableController) - DNS filters title */
 "dns_filters_title" = "DNS-Filter";
 
 /*(DnsLogController) status of dns request */
-"dns_request_status_blocked" = "Gesperrt";
+"dns_request_status_blocked" = "Blockiert";
 
 /*(DnsLogController) status of dns request */
 "dns_request_status_processed" = "Verarbeitet";
@@ -740,64 +761,64 @@
 "dns_request_status_allowlisted" = "Zugelassen";
 
 /*(DnsLogController) user status of dns request */
-"dns_request_user_status_added_to_whitelist" = "zu Positivliste hinzugefügt";
+"dns_request_user_status_added_to_whitelist" = "zur Freigabeliste hinzugefügt";
 
 /*(DnsLogController) user status of dns request */
-"dns_request_user_status_added_to_blacklist" = "zu Sperrliste hinzugefügt";
+"dns_request_user_status_added_to_blacklist" = "zur Blockliste hinzugefügt";
 
 /*(DnsLogController) user status of dns request */
-"dns_request_user_status_removed_from_whitelist" = "aus Positivliste entfernt";
+"dns_request_user_status_removed_from_whitelist" = "aus der Freigabeliste entfernt";
 
 /*(DnsLogController) user status of dns request */
-"dns_request_user_status_removed_from_blacklist" = "aus Sperrliste entfernt";
+"dns_request_user_status_removed_from_blacklist" = "aus der Blockliste entfernt";
 
 /* (OnboardingController) first step text*/
-"onboarding_first_step_text" = "Öffnen Sie die <b>Einstellungen</b>";
+"onboarding_first_step_text" = "Öffne die <b>Einstellungen</b>.";
 
 /* (OnboardingController) first step with advanced protection text*/
-"advanced_protection_onboarding_first_step_text" = "Öffnen Sie die <b>Einstellungen</b>.";
+"advanced_protection_onboarding_first_step_text" = "Öffne die <b>Einstellungen</b>.";
 
 /* (OnboardingController) second step text */
-"onboarding_second_step_text" = "Tippen Sie auf <b>Safari</b>, wischen Sie nach unten und wählen Sie <b>Inhaltsblocker</b>.";
+"onboarding_second_step_text" = "Tippe auf <b>Safari</b>, wische nach unten und tippe auf <b>Inhaltsblocker</b>.";
 
 /* (OnboardingController) second step with advanced protection text */
-"advanced_protection_onboarding_second_step_text" = "Wechseln Sie zu <b>Safari > Erweiterungen</b>.";
+"advanced_protection_onboarding_second_step_text" = "Gehe zu <b>Safari > Erweiterungen</b>.";
 
 /* (OnboardingController) second step with advanced protection text for iOS 18+ */
-"advanced_protection_onboarding_second_step_text_ios_18" = "Wechseln Sie zu <b>Apps > Safari > Erweiterungen</b>.";
+"advanced_protection_onboarding_second_step_text_ios_18" = "Gehe zu <b>Apps > Safari > Erweiterungen</b>.";
 
 /* (OnboardingController) third step text */
-"onboarding_third_step_text" = "<b>Aktivieren</b> Sie alle AdGuard-Erweiterungen.";
+"onboarding_third_step_text" = "<b>Aktiviere</b> alle AdGuard-Erweiterungen.";
 
 /* (OnboardingController) third step with advanced protection text */
-"advanced_protection_onboarding_third_step_text" = "Setzen Sie alle AdGuard-Schalter auf <b>Ein</b>. Sie können jetzt loslegen!";
+"advanced_protection_onboarding_third_step_text" = "Stelle alle AdGuard-Schalter auf <b>Ein</b>. Jetzt kann es losgehen!";
 
 /* (OnboardingContentView) fours step. '%@' will be replaced with the share icon */
-"onboarding_fours_step_text" = "Für den <b>Erweiterten</b> Schutz öffnen Sie Safari, tippen Sie auf das Symbol auf der linken Seite des Adressleiste,<br><br> %@ <br><br>dann tippen Sie auf „Erweiterungen verwalten“ und aktivieren dort <b>AdGuard</b>.";
+"onboarding_fours_step_text" = "Für den <b>Erweiterten</b> Schutz öffne Safari und tippe auf das Symbol links neben der Adressleiste,<br><br> %@ <br><br>tippe dann auf <b>Erweiterungen verwalten</b> und aktiviere <b>AdGuard</b>.";
 
 /* (BlockRequestController) Block request title */
 "block_request" = "Anfrage sperren";
 
 /* (BlockRequestController) Allowlist request title */
-"whitelist_request" = "Domain zur Positivliste hinzufügen";
+"whitelist_request" = "Domain zur Freigabeliste hinzufügen";
 
 /* (AEUIPlayerViewController) Video Tutorial title */
-"video_tutorial_title" = "Video-Anleitung";
+"video_tutorial_title" = "Video-Tutorial";
 
 /* (NewDnsServerController) error message text */
-"invalid_upstream_message" = "Sie haben eine ungültigen Upstream eingegeben";
+"invalid_upstream_message" = "Du hast einen ungültigen Upstream eingegeben";
 
 /* (UpstreamsController) error message text */
-"invalid_ip_message" = "Sie haben eine ungültige IP-Adresse eingegeben";
+"invalid_ip_message" = "Du hast eine ungültige IP-Adresse eingegeben";
 
 /* (NewDnsServerController) error title when trying to add unsupported protocol for DNS native implementation */
 "invalid_dns_protocol_title" = "Ungültiges DNS-Protokoll";
 
 /* (NewDnsServerController) error message when trying to add unsupported protocol for DNS native implementation */
-"invalid_dns_protocol_message" = "%@ wird von iOS noch nicht unterstützt. Versuchen Sie einen anderen Upstream einzurichten.";
+"invalid_dns_protocol_message" = "%@ wird von iOS noch nicht unterstützt. Versuche, einen anderen Upstream hinzuzufügen.";
 
 /*(DnsFiltersController) the error message that is shown when trying to add a duplicate custom dns server */
-"custom_dns_server_exists" = "Sie haben versucht, einen DNS-Server doppelt hinzuzufügen. Der Server mit dem angegebenen Upstream ist bereits in der Liste enthalten";
+"custom_dns_server_exists" = "Du hast versucht, einen DNS-Server doppelt hinzuzufügen. Der Server mit dem angegebenen Upstream ist bereits in der Liste enthalten";
 
 /* (NewDnsServerController) save and select button title */
 "save_and_select_button_title" = "Speichern und auswählen";
@@ -812,16 +833,16 @@
 "delete_button_title" = "Löschen";
 
 /* (NewDnsServerController) add dns server alert title */
-"add_dns_server_alert_title" = "Benutzerdefinierten DNS-Server hinzufügen";
+"add_dns_server_alert_title" = "Eigenen DNS-Server hinzufügen";
 
 /* (NewDnsServerController) edit dns server alert title */
-"edit_dns_server_alert_title" = "Benutzerdefinierten DNS-Server bearbeiten";
+"edit_dns_server_alert_title" = "Eigenen DNS-Server bearbeiten";
 
 /* (DnsRequestDetailsController) - matched filter name for user filter */
-"system_blacklist" = "System-Sperrliste";
+"system_blacklist" = "System-Blockliste";
 
 /* (DnsRequestDetailsController) - matched filter name for user filter */
-"system_whitelist" = "System-Positivliste";
+"system_whitelist" = "System-Freigabeliste";
 
 /* (DnsRequestDetailsController) "Details" title for section header */
 "tracker_details_header" = "Details";
@@ -875,10 +896,10 @@
 "dns_answer_title" = "DNS-Antwort";
 
 /* (DnsRequestDetailsController) "Matched filter" title for cell */
-"matched_filter_title" = "Angepasster Filter";
+"matched_filter_title" = "Passender Filter";
 
 /* (DnsRequestDetailsController) "Matched rules" title for cell */
-"matched_rule_title" = "Angepasste Regel";
+"matched_rule_title" = "Passende Regel";
 
 /* (DnsRequestDetailsController) "Original answer" title for cell */
 "original_answer_title" = "Ursprüngliche Antwort";
@@ -887,7 +908,7 @@
 "empty_dns_answer" = "Leer";
 
 /* (BugReportController) Message when bug report failed */
-"bug_report_failed_message" = "Fehlerbericht konnte nicht gesendet werden. Bitte versuchen Sie es erneut";
+"bug_report_failed_message" = "Fehlerbericht wurde nicht gesendet, bitte versuche es erneut";
 
 /* (BugReportController) Message when bug report successed */
 "bug_report_successed_message" = "Fehlerbericht erfolgreich gesendet!";
@@ -899,19 +920,19 @@
 "requests_info_alert_title" = "Anfragen";
 
 /* (ActivityViewController) - Requests alert message */
-"requests_info_alert_message" = "Jedes Mal, wenn Sie eine Website besuchen, wird eine Anfrage gesendet. Websites können versteckte Anfragen senden und persönliche Daten preisgeben. Es ist hilfreich, die Anzahl solcher Anfragen zu ermitteln, um das Ausmaß dieses Problems zu erkennen.";
+"requests_info_alert_message" = "Jedes Mal, wenn du eine Website besuchst, wird eine Anfrage gesendet. Websites können versteckte Anfragen senden und persönliche Daten preisgeben. Die Gesamtzahl der Anfragen zu kennen hilft dir, das Ausmaß dieses Problems zu erkennen.";
 
 /* (ActivityViewController) -  Blocked alret title */
 "blocked_info_alert_title" = "Gesperrte Anfragen";
 
 /* (ActivityViewController) -  Blocked alret message */
-"blocked_info_alert_message" = "AdGuard filtert die meisten DNS-Anfragen Ihres Telefons und sperrt Tracking und gefährliche Anfragen\n\nHier sehen Sie die Gesamtzahl der von AdGuard gesperrten Anfragen für den ausgewählten Zeitraum";
+"blocked_info_alert_message" = "AdGuard filtert die meisten DNS-Anfragen deines Smartphones und blockiert Tracking-Versuche sowie schädliche Anfragen\n\nHier siehst du die Gesamtzahl der von AdGuard blockierten Anfragen für den ausgewählten Zeitraum";
 
 /* (ActivityViewController) - encrypted alert title */
 "encrypted_info_alert_title" = "Verschlüsselte Anfragen";
 
 /* (ActivityViewController) - encrypted alert message */
-"encrypted_info_alert_message" = "Die Anzahl der verschlüsselten DNS-Anfragen. Sie müssen einen verschlüsselten DNS-Server verwenden, um Ihren DNS-Verkehr zu verschlüsseln.";
+"encrypted_info_alert_message" = "Anzahl verschlüsselter DNS-Anfragen. Um deinen DNS-Datenverkehr zu verschlüsseln, musst du einen verschlüsselten DNS-Server nutzen.";
 
 /* (ActivityViewController) - Average time title */
 "average_info_alert_title" = "Durchschnittliche Dauer";
@@ -923,7 +944,7 @@
 "data_saved_info_alert_title" = "Eingesparte Daten";
 
 /* (ActivityViewController) -  Data saved alret message */
-"data_saved_info_alert_message" = "AdGuard verhindert, dass Ihr Gerät In-App-Tracker lädt, und reduziert so die Datennutzung Ihres Geräts\n\nHier sehen Sie die Gesamtdatenmenge, die von AdGuard für den ausgewählten Zeitraum gespeichert wurde";
+"data_saved_info_alert_message" = "AdGuard verhindert, dass dein Gerät In-App-Tracker lädt, und reduziert so seinen Datenverbrauch\n\nHier siehst du die Gesamtmenge an Daten, die du mit AdGuard im ausgewählten Zeitraum eingespart hast";
 
 /* (ActivityViewController) - Companies alert title */
 "companies_info_alert_title" = "Zahl der Unternehmen";
@@ -935,7 +956,7 @@
 "all_requests_alert_action" = "Alle Anfragen";
 
 /* (ActivityViewController) - Blocked only alert action */
-"blocked_only_alert_action" = "Nur gesperrte";
+"blocked_only_alert_action" = "Nur blockierte";
 
 /* (ActivityViewController) - Allowed only alert action */
 "allowed_only_alert_action" = "Nur zugelassene";
@@ -953,23 +974,23 @@
 "blocked_number" = "%d blockiert";
 
 /* (HowToSetupController) - Native DNS setup title '%@' stands for application name */
-"native_dns_setup_title" = "Aktivieren Sie %@ in Ihren DNS-Einstellungen";
+"native_dns_setup_title" = "Aktiviere %@ in deinen DNS-Einstellungen";
 
 /* (HowToSetupController) - Native DNS setup description '%@' stands for application name */
-"native_dns_setup_description" = "Um natives DNS zu aktivieren, öffnen Sie die <b>„Systemeinstellungen“ ➜ „Allgemein“ ➜ „VPN & Netzwerk“ ➜ „DNS“</b> und wählen dort <b>%@</b>.";
+"native_dns_setup_description" = "Um natives DNS zu nutzen, wähle <b>%@</b> unter <b>Einstellungen > Allgemein > VPN & Netzwerk > DNS</b>.";
 
 /* (HowToSetupController) - Native DNS setup description '%@' stands for application name; String for iOS 15 and newer */
-"native_dns_setup_description_ios15" = "Um natives DNS zu verwenden, öffnen Sie die <b>„Systemeinstellungen“ ➜ „Allgemein“ ➜ „VPN und Geräteverwaltung“ ➜ „DNS“</b> und wählen Sie dort <b>%@</b>.";
+"native_dns_setup_description_ios15" = "Um natives DNS zu verwenden, wähle <b>%@</b> unter <b>Systemeinstellungen > Allgemein > VPN und Geräteverwaltung > DNS</b>.";
 
 /* (ConnectivityAssistWarningController) Connectivity Assist warning description; <br><br> stands for a paragraph break */
-"connectivity_assist_warning_summary" = "Wir empfehlen, die Verbindungshilfe unter <b>Systemeinstellungen → WLAN → Verbindungshilfe</b> zu deaktivieren";
-"connectivity_assist_warning_badge_description" = "Wir empfehlen, die Verbindungshilfe unter <b>Systemeinstellungen → WLAN → Verbindungshilfe</b> zu deaktivieren";
+"connectivity_assist_warning_summary" = "Wir empfehlen, die Verbindungshilfe unter <b>Einstellungen → WLAN → Verbindungshilfe</b> zu deaktivieren";
+"connectivity_assist_warning_badge_description" = "Wir empfehlen, die Verbindungshilfe unter <b>Einstellungen → WLAN → Verbindungshilfe</b> zu deaktivieren";
 
 /* (RateAppController) Rate app description text (\n) stands for new line */
-"rate_app_description" = "Wie würden Sie Ihre Erfahrung mit AdGuard beschreiben?";
+"rate_app_description" = "Bist du mit der Werbeblockierung bisher zufrieden?";
 
 /* (RateAppProblemController) Rate app problem description text (\n) stands for new line */
-"rate_app_problem_description" = "Stellen Sie sicher, dass Sie den Browser <b>Safari</b> verwenden.<br> Derzeit ist es technisch nicht möglich, Inhalte in anderen Browsern zu sperren.<br> Öffnen Sie die „Einstellungen“ ➜ „Safari“ ➜ „Allgemein“ ➜ „Inhaltsblocker“ und aktivieren Sie dort alle benötigten Filterlisten.<br> Starten Sie die App „Safari“ neu: Beenden und erneut öffnen.";
+"rate_app_problem_description" = "Stelle sicher, dass du den <b>Safari-Browser</b> nutzt.<br>Derzeit ist es technisch unmöglich, Inhalte in anderen Browsern zu blockieren.<br>Gehe zu den Einstellungen für den Safari-Schutz und aktiviere alle erforderlichen Filterlisten.<br>Starte die Safari-App neu: Beende sie und öffne sie erneut.";
 
 /* (FilterDetailsViewController) Version subtitle for detailed filter info */
 "detailed_filter_info_version_subtitle" = "Version";
@@ -987,7 +1008,7 @@
 "detailed_filter_info_subscription_subtitle" = "Abonnement-URL";
 
 /* (AddRuleController) Error description when adding rule that already exists */
-"user_rule_exists_error" = "Sie versuchen, eine Regel hinzuzufügen, die bereits in der Liste enthalten ist";
+"user_rule_exists_error" = "Du versuchst, eine Regel hinzuzufügen, die bereits in der Liste steht";
 
 // MARK: - Strings for UserRulesRedirectController
 /* (UserRulesRedirectController) - Processing state title */
@@ -998,10 +1019,10 @@
 "user_rules_processing_descr" = "Einen Moment bitte ...";
 
 /* (UserRulesRedirectController) - Description when allowlist rule is removed; %@ stands for 'allowlist' word hex color */
-"user_rules_allowlist_rule_removed" = "wurde aus der <u style=color:%@>Positivliste</u> entfernt";
+"user_rules_allowlist_rule_removed" = "wurde aus der <u style=color:%@>Freigabeliste</u> entfernt";
 
 /* (UserRulesRedirectController) - Description when new allowlist rule is added; %@ stands for 'allowlist' word hex color */
-"user_rules_allowlist_rule_added" = "wurde der <u style=color:%@>Positivliste</u> hinzugefügt";
+"user_rules_allowlist_rule_added" = "wurde der <u style=color:%@>Freigabeliste</u> hinzugefügt";
 
 /* (UserRulesRedirectController) - Description when blocklist rule is added; %@ stands for 'user rules' words hex color */
 "user_rules_blocklist_rule_added" = "hat eine neue Sperrregel in <u style=color:%@>Benutzerregeln</u>";
@@ -1018,10 +1039,10 @@
 "security_filters_feature_name" = "Sicherheitsfilter ";
 
 /* (PremiumFeature) - DNS privacy premium feature name */
-"dns_privacy_feature_name" = "DNS-Datenschutz";
+"dns_privacy_feature_name" = "DNS-Schutz";
 
 /* (PremiumFeature) - Custom filters premium feature name */
-"custom_filters_feature_name" = "Benutzerdefinierte Filter";
+"custom_filters_feature_name" = "Eigene Filter";
 
 /* (PremiumFeature) - Advanced protection premium feature description */
 "advanced_protection_feature_description" = "Bessere Methoden zum Sperren komplexer Anzeigen, wie YouTube-Werbung in Safari";
@@ -1030,10 +1051,10 @@
 "security_filters_feature_description" = "Sperrt Phishing, Malware und verdächtige Inhalte";
 
 /* (PremiumFeature) - DNS privacy premium feature description */
-"dns_privacy_feature_description" = "Sperren Sie In-App-Tracker, die stillschweigend Daten über Sie sammeln";
+"dns_privacy_feature_description" = "Blockiere In-App-Tracker, die unbemerkt Daten über dich sammeln";
 
 /* (PremiumFeature) - Custom filters premium feature description */
-"custom_filters_feature_description" = "Verwenden Sie Filter von Drittanbietern oder erstellen Sie eigene";
+"custom_filters_feature_description" = "Verwende Filter von Drittanbietern oder erstelle eigene";
 
 // MARK: - Strings for VoiceOver -
 // MARK: - MainTabBarController
@@ -1090,22 +1111,22 @@
 // MARK: - GetProTableController
 /* (GetProTableController) Choose your subscription type for VoiceOver*/
 
-"choose_sub_voiceover" = "Wählen Sie Ihren Abonnement-Typ";
+"choose_sub_voiceover" = "Wähle deinen Abonnement-Typ";
 
 // MARK: - LoginController
 /* (LoginController) Enter your email here title for VoiceOver*/
 
-"enter_email_voiceover" = "Geben Sie hier Ihre E-Mail-Adresse ein";
+"enter_email_voiceover" = "Gib hier deine E-Mail-Adresse ein";
 
 /* (LoginController) Enter your password here title for VoiceOver*/
-"enter_password_voiceover" = "Geben Sie hier Ihr Passwort ein";
+"enter_password_voiceover" = "Gib hier dein Passwort ein";
 
 // MARK: = ImportSettingsController
 /* (ImportSettingsController) add custom content blocker filter format */
-"import_custom_cb_filter_format" = "Benutzerdefinierten Inhaltsfilter %@ hinzufügen";
+"import_custom_cb_filter_format" = "Eigenen Inhaltsblocker-Filter hinzufügen: %@";
 
 /* (ImportSettingsController) add custom dns filter format */
-"import_dns_filter_format" = "Benutzerdefinierten DNS-Filter %@ hinzufügen";
+"import_dns_filter_format" = "Eigenen DNS-Filter %@ hinzufügen";
 
 /* (ImportSettingsController) enable content blocker filter format */
 "enable_cb_filter_format" = "Filter aktivieren: %@";
@@ -1120,33 +1141,33 @@
 "import_dns_settings_format" = "DNS-Server auswählen: %@";
 
 /* (ImportSettingsController) activate license format */
-"import_license_format" = "Premium-Funktionen mit %@ Lizenzschlüssel aktivieren";
+"import_license_format" = "Premium-Funktionen mit dem Lizenzschlüssel %@ aktivieren";
 
 /* (ImportSettingsController) add user rules title */
-"import_user_rules" = "Benutzerdefinierte Regeln hinzufügen";
+"import_user_rules" = "Benutzerregeln hinzufügen";
 
 /* (ImportSettingsController) add dns rules title */
-"import_dns_user_rules" = "Benutzerdefinierte DNS-Regeln hinzufügen";
+"import_dns_user_rules" = "DNS-Benutzerregeln hinzufügen";
 
 /* (ImportSettingsController) disable YouTube feature title */
 "disable_youtube_feature" = "AdGuard Player deaktivieren";
 
 /* (LowLevelSettingsController) Low level settings description. <b style=color:#c23814ff> It is a color for WARNING! word*/
-"low_level_description" = "<b style=color:#c23814ff>Warnhinweis!</b> Das Aktivieren dieser Funktionen kann die Internetverbindung unterbrechen oder Ihre Sicherheit und Privatsphäre gefährden.";
+"low_level_description" = "<b style=color:#c23814ff>ACHTUNG!</b> Wenn du diese Funktionen aktivierst, kann deine Internetverbindung unterbrochen oder deine Sicherheit und Privatsphäre gefährdet werden.";
 
 /* (LowLevelSettingsController) Low level settings beta channel link */
-"low_level_beta_link" = "Interessieren Sie sich für neue Funktionen von AdGuard? Besuchen Sie unseren <a href=\"%@\">Beta-Kanal</a>.";
+"low_level_beta_link" = "Interessierst du dich für neue AdGuard-Funktionen? Probiere unseren <a href=\"%@\">Beta-Kanal</a> aus.";
 
 /* (LowLevelSettingsController) Low level bootstraps placeholder */
-"low_level_bootstraps_placeholder" = "Liste der DNS-Server, die für die Auflösung von DOH/DOT-Hostnamen verwendet werden";
+"low_level_bootstraps_placeholder" = "Liste unverschlüsselter DNS-Server zur Auflösung von DOH/DOT-Hostnamen (falls vorhanden)";
 
 /* low_level_fallbacks_placeholder
 (LowLevelSettingsController) Low level fallbacks placeholder
 
 DO NOT TRANSLATE "none" */
-"low_level_fallbacks_placeholder" = "Ein Fallback-DNS-Resolver für den Fall, dass der konfigurierte Server nicht verfügbar ist. Bei einer leeren Zeile wird der System-DNS als Fallback verwendet. Bei der Zeile „none“ wird kein Fallback verwendet.";
+"low_level_fallbacks_placeholder" = "Ein Fallback-DNS-Resolver, der verwendet wird, wenn der konfigurierte Server nicht verfügbar ist. Eine leere Zeichenfolge bedeutet, dass das System-DNS als Fallback verwendet wird. Die Zeichenfolge „none“ bedeutet, dass kein Fallback verwendet wird.";
 /* (UpstreamsController) bootstraps title */
-"upstreams_bootstraps_title" = "Bootstraps";
+"upstreams_bootstraps_title" = "Bootstrap-Server";
 
 /* (UpstreamsController) bootstraps description */
 "upstreams_bootstraps_description" = "Bootstrap-IP-Adresse";
@@ -1176,24 +1197,24 @@ DO NOT TRANSLATE "none" */
 "unsupported_setting" = "Diese Option ist nicht mit dem nativen DNS-Modus kompatibel";
 
 /* (SetappManager) - alert message on error during login via setapp  */
-"setapp_device_limit_reached" = "Sie haben die maximale Anzahl von Geräten mit Ihrem Setapp-Konto verbunden.";
+"setapp_device_limit_reached" = "Du hast die maximale Anzahl von Geräten mit deinem Setapp-Konto verbunden.";
 
 /* (AdvancedYouTubeBlockingController) YouTube blocking instruction text that is shown if youtube app is installed */
-"block_youtube_ads_instructions_safari" = "Wussten Sie, dass YouTube seine Algorithmen geändert hat, um Ihnen mehr Werbung zu zeigen?<br><br>Um diese zu sperren, gehen Sie wie folgt vor:<br><br>1. Starten Sie <a href=\"%@\">Safari</a><br><br>2. Öffnen Sie youtube.com<br><br>3. Tippen Sie auf %@ Teilen.<br><br>4. Tippen Sie auf „Werbung in YouTube sperren (AdGuard)“.";
+"block_youtube_ads_instructions_safari" = "Wusstest du, dass YouTube seine Algorithmen geändert hat, um dir mehr Werbung zu zeigen?<br><br>Um diese zu blockieren, musst du Folgendes tun:<br><br>1. Öffne <a href=\"%@\">Safari</a>.<br><br>2. Öffne youtube.com.<br><br>3. Tippe auf %@ Teilen.<br><br>4. Tippe auf „YouTube-Werbung blockieren (von AdGuard)“.";
 
 /* (AdvancedYouTubeBlockingController) YouTube blocking instruction text  */
-"block_youtube_ads_instructions" = "Wussten Sie, dass YouTube seine Algorithmen geändert hat, um Ihnen mehr Werbung zu zeigen?<br><br>Um diese zu sperren, gehen Sie wie folgt vor:<br><br>1. Öffnen Sie <a href=\"%@\">youtube.com</a> in Safari.<br><br>2. Tippen Sie %@ auf Teilen.<br><br>3. Klicken Sie auf „Youtube-Werbung sperren (mit AdGuard)“.";
+"block_youtube_ads_instructions" = "Wusstest du, dass YouTube seine Algorithmen geändert hat, um dir mehr Werbung zu zeigen?<br><br>Um diese zu blockieren, gehe wie folgt vor:<br><br>1. Öffne <a href=\"%@\">youtube.com</a> in Safari.<br><br>2. Tippe auf %@ Teilen.<br><br>3. Tippe auf „YouTube-Werbung blockieren (von AdGuard)“.";
 
 /* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text that is shown if youtube app is installed */
-"block_youtube_ads_instructions_done_text_safari" = "Fertig! Jetzt können Sie YouTube ohne Werbung ansehen.\n\nWenn die Erweiterung aktiviert ist, wird neben dem YouTube-Logo die Beschriftung „mit AdGuard“ angezeigt.<br><br><b>Wenn Sie die Seite neu laden, müssen Sie die Schritte 3 und 4 erneut ausführen.</b>";
+"block_youtube_ads_instructions_done_text_safari" = "Fertig! Jetzt kannst du YouTube ohne Werbung ansehen.\n\nWenn die Erweiterung aktiviert ist, wird neben dem YouTube-Logo der Hinweis „mit AdGuard“ angezeigt.<br><br><b>Wenn du die Seite neu lädst, musst du die Schritte 3 und 4 erneut ausführen.</b>";
 
 /* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text  */
-"block_youtube_ads_instructions_done_text" = "Fertig! Jetzt können Sie YouTube ohne Werbung ansehen.\n\nWenn die Erweiterung aktiviert ist, wird neben dem YouTube-Logo die Beschriftung „mit AdGuard“ angezeigt.<br><br><b>Wenn Sie die Seite neu laden, müssen Sie die Schritte 2 und 3 erneut ausführen.</b>";
+"block_youtube_ads_instructions_done_text" = "Fertig! Jetzt kannst du YouTube ohne Werbung ansehen.\n\nWenn die Erweiterung aktiviert ist, wird neben dem YouTube-Logo die Beschriftung „mit AdGuard“ angezeigt.<br><br><b>Wenn du die Seite neu lädst, musst du die Schritte 2 und 3 erneut ausführen.</b>";
 
 // MARK: - YouTubeAdsRequestHandler
 /* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was successfully executed */
 
-"youtube_script_success_title" = "YouTube ist jetzt werbefrei! Bitte beachten Sie, dass Sie diese Erweiterung erneut ausführen müssen, wenn Sie die Seite neu laden.";
+"youtube_script_success_title" = "YouTube ist jetzt werbefrei! Du musst diese Erweiterung jedes Mal erneut ausführen, wenn du die Seite neu lädst.";
 
 /* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was launched on wrong domain */
 "youtube_script_wrong_domain_title" = "Diese Erweiterung funktioniert nur auf YouTube.";
@@ -1207,10 +1228,10 @@ DO NOT TRANSLATE "none" */
 // MARK: - ActionExtensionMainController
 /* (ActionExtensionMainController) - ActionExtension info for iOS 15>= */
 
-"action_extension_obsolete_info" = "Diese Erweiterung ist veraltet, aber die neue AdGuard-Erweiterung für Safari ist im aA-Menü der Adresszeile verfügbar. Um die neue Erweiterung zu verwenden, öffnen Sie das aA-Menü, tippen Sie auf „Erweiterungen verwalten“ und aktivieren dort den Schalter für AdGuard ein.";
+"action_extension_obsolete_info" = "Diese Aktionserweiterung ist veraltet, aber die neue AdGuard-Web-Erweiterung für Safari ist im aA-Menü verfügbar. Um die neue Erweiterung zu verwenden, öffne das aA-Menü, tippe auf „Erweiterungen verwalten“ und aktiviere den Schalter für AdGuard.";
 
 /* (ActionExtensionMainController) - ActionExtension info for iOS 14<= */
-"action_extension_new_version_info" = "Eine neue Version dieser Erweiterung ist für iOS 15 verfügbar. Sie bietet mehr Funktionen und eine verbesserte Benutzeroberfläche. Denken Sie daran, zu aktualisieren!";
+"action_extension_new_version_info" = "Eine neue Version dieser Erweiterung ist für iOS 15 verfügbar. Sie bietet mehr Funktionen und eine verbesserte Benutzeroberfläche. Vergiss nicht, sie zu aktualisieren!";
 
 /* (BackgroundFetchController) - Background app refresh default title */
 "background_fetch_default_period" = "Standardintervall";
@@ -1231,13 +1252,13 @@ DO NOT TRANSLATE "none" */
 "background_app_refresh_time_title" = "App im Hintergrund aktualisieren";
 
 /* (DnsProvidersController) - add new dns server title */
-"add_custom_dns_server_title" = "Benutzerdefinierten DNS-Server hinzufügen";
+"add_custom_dns_server_title" = "Eigenen DNS-Server hinzufügen";
 
 /* (DnsProvidersController) - Header title */
 "dns_provider_controller_title" = "DNS-Server";
 
 /* (DnsProvidersController) - Header description */
-"dns_provider_controller_description" = "Sie können Ihre Online-Privatsphäre durch Verschlüsselung des DNS-Verkehrs verbessern. Wählen Sie dazu einen der empfohlenen DNS-Anbieter.";
+"dns_provider_controller_description" = "Du kannst deine Privatsphäre im Internet verbessern, indem du den DNS-Verkehr verschlüsselst. Wähle dazu einen der empfohlenen DNS-Anbieter.";
 
 /* (DnsProviderDetailsController) Server title */
 "server_title" = "Server";
@@ -1249,13 +1270,13 @@ DO NOT TRANSLATE "none" */
 "youtube_player_controller_bad_url_title" = "Ungültige URL";
 
 /* (YoutubePlayerController) 'bad url' alert message */
-"youtube_player_controller_bad_url_message" = "Bitte geben Sie einen Link zu YouTube an";
+"youtube_player_controller_bad_url_message" = "Gib bitte einen YouTube-Link an";
 
 /* (YoutubePlayerController) 'content blocking list error' alert title */
 "youtube_player_controller_content_blocking_list_error_title" = "Fehler beim Filtern";
 
 /* (YoutubePlayerController) 'content blocking list error' alert message */
-"youtube_player_controller_content_blocking_list_error_message" = "Zusammenstellen der Sperrliste fehlgeschlagen";
+"youtube_player_controller_content_blocking_list_error_message" = "Zusammenstellen der Blockliste fehlgeschlagen";
 
 /* (YoutubePlayerController) 'userscript error' alert title */
 "youtube_player_controller_userscript_error_title" = "Benutzerskript-Fehler";
@@ -1270,22 +1291,22 @@ DO NOT TRANSLATE "none" */
 "youtube_player_controller_feature_disabled_message" = "Die Videofreigabe mit AdGuard steht derzeit nicht zur Verfügung";
 
 /* (YouTubeAdsRequestHandler) 'no url error' alert title */
-"youtube_share_extension_no_url_title" = "Keine Adresse angegeben";
+"youtube_share_extension_no_url_title" = "Keine URL angegeben";
 
 /* (YouTubeAdsRequestHandler) 'no url error' alert message */
-"youtube_share_extension_no_url_summary" = "Übergeben Sie YouTube-Videos an AdGuard, um diese ohne Werbung wiederzugeben";
+"youtube_share_extension_no_url_summary" = "Teile YouTube-Videos mit AdGuard, um sie ohne Werbung anzusehen";
 
 /* (YouTubeAdsRequestHandler) 'bad url error' alert title */
 "youtube_share_extension_bad_url_title" = "Ungültige URL";
 
 /* (YouTubeAdsRequestHandler) 'bad url error' alert message */
-"youtube_share_extension_bad_url_summary" = "Übergeben Sie YouTube-Videos an AdGuard, um diese ohne Werbung wiederzugeben";
+"youtube_share_extension_bad_url_summary" = "Teile YouTube-Videos mit AdGuard, um sie ohne Werbung anzusehen";
 
 /* (YouTubeAdsRequestHandler) 'item provider error' alert title */
 "youtube_share_extension_item_provider_error_title" = "Interner Fehler";
 
 /* (YouTubeAdsRequestHandler) 'item provider error' alert message */
-"youtube_share_extension_item_provider_error_summary" = "Der Link konnte nicht an AdGuard übergeben werden";
+"youtube_share_extension_item_provider_error_summary" = "Der Link konnte nicht mit AdGuard geteilt werden";
 
 /* (YouTubeAdsRequestHandler) 'item provider error' alert title */
 "youtube_share_extension_item_provider_unknown_error_title" = "Unbekannter Fehler";
@@ -1294,4 +1315,4 @@ DO NOT TRANSLATE "none" */
 "youtube_share_extension_item_provider_unknown_error_summary" = "Ein Problem ist aufgetreten";
 
 /* (DevAccountMigrationHelper) 'Content blockers are disabled after dev account migration' notification title */
-"dev_account_migration_helper_content_blockers_disabled_title" = "AdGuard-Inhaltsblocker sind in den Safari-Einstellungen deaktiviert. Aktivieren Sie sie, damit Werbung und Tracker blockiert werden können.";
+"dev_account_migration_helper_content_blockers_disabled_title" = "AdGuard-Inhaltsblocker sind in den Safari-Einstellungen deaktiviert. Aktiviere sie, damit wir Werbung und Tracker blockieren können.";

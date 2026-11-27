@@ -32,7 +32,7 @@
 "M4r-q5-RXv.text" = "Domainname:";
 
 /* Class = "UILabel"; text = "You can see who tries to track you, view stats and the log of DNS requests blocking"; ObjectID = "T0y-mr-Zwa"; */
-"T0y-mr-Zwa.text" = "Sie können sich anzeigen lassen, wer versucht, Sie zu verfolgen und Statistiken und das Protokoll der Sperrungen von DNS-Anfragen einsehen";
+"T0y-mr-Zwa.text" = "Du kannst sehen, wer dich zu verfolgen versucht, sowie Statistiken und das Protokoll der blockierten DNS-Anfragen einsehen";
 
 /* Class = "UILabel"; text = "DNS protection is disabled"; ObjectID = "X1F-2p-Xpe"; */
 "X1F-2p-Xpe.text" = "DNS-Schutz ist deaktiviert";
@@ -47,10 +47,10 @@
 "Xj3-X8-fnq.normalTitle" = "Unternehmen";
 
 /* Class = "UILabel"; text = "AdGuard can’t see DNS queries in this mode. If you want to see DNS activity of your device, use AdGuard implementation."; ObjectID = "a0E-KM-oA3"; */
-"a0E-KM-oA3.text" = "AdGuard kann in diesem Modus keine DNS-Anfragen erkennen. Wenn Sie die DNS-Aktivität Ihres Geräts angezeigt bekommen möchten, verwenden Sie die AdGuard-Implementierung.";
+"a0E-KM-oA3.text" = "AdGuard kann in diesem Modus keine DNS-Anfragen einsehen. Wenn du die DNS-Aktivität deines Geräts sehen möchtest, nutze die AdGuard-Implementierung.";
 
 /* Class = "UILabel"; text = "Security filters, DNS privacy, custom filters, etc."; ObjectID = "ae4-WL-0pQ"; */
-"ae4-WL-0pQ.text" = "Sicherheitsfilter, DNS-Datenschutz, benutzerdefinierte Filter usw.";
+"ae4-WL-0pQ.text" = "Sicherheitsfilter, DNS-Datenschutz, eigene Filter usw.";
 
 /* Class = "UILabel"; text = "Server"; ObjectID = "baH-YE-AMw"; */
 "baH-YE-AMw.text" = "Server";
@@ -83,7 +83,7 @@
 "lKJ-8V-GJi.normalTitle" = "Anfragen";
 
 /* Class = "UILabel"; text = "Native DNS"; ObjectID = "mSj-Zz-Gm9"; */
-"mSj-Zz-Gm9.text" = "Nativer DNS ist aktiviert";
+"mSj-Zz-Gm9.text" = "Natives DNS";
 
 /* Class = "UIButton"; normalTitle = "requests"; ObjectID = "qPQ-vV-fXm"; */
 "qPQ-vV-fXm.normalTitle" = "Anfragen";

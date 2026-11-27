@@ -22,6 +22,7 @@ protocol LicenseProductChoiceCellDelegate: AnyObject {
     func productChoiceButtonTapped()
     func subscribeButtonTapped()
     func restorePurchaseButtonTapped()
+    func introOfferBannerDismissed()
 }
 
 /// This cell displays info about subscription plans and restoring purchase available for the user
@@ -49,6 +50,14 @@ final class LicenseProductChoiceCell: UITableViewCell, Reusable {
         label.greyText = true
         label.textAlignment = .center
         return label
+    }()
+
+    private lazy var introOfferBannerView: IntroOfferBannerView = {
+        let view = IntroOfferBannerView()
+        view.crossTapped = { [weak self] in
+            self?.handleIntroOfferCrossTapped()
+        }
+        return view
     }()
 
     private lazy var licenseProductButton: LicenseProductButton = {
@@ -89,7 +98,14 @@ final class LicenseProductChoiceCell: UITableViewCell, Reusable {
     private var iPadConstraints: [NSLayoutConstraint] = []
     private var compactConstraints: [NSLayoutConstraint] = []
     private var licenseProductButtonTopConstraintWithTrialLabel: NSLayoutConstraint!
+    private var licenseProductButtonTopConstraintWithBanner: NSLayoutConstraint!
     private var licenseProductButtonTopConstraintWithoutTrialLabel: NSLayoutConstraint!
+    private var trialLabelTopConstraintWithIntroOfferBanner: NSLayoutConstraint!
+    private var trialLabelTopConstraintWithoutIntroOfferBanner: NSLayoutConstraint!
+    private var introOfferBannerTopConstraint: NSLayoutConstraint!
+    private var introOfferBannerLeadingConstraint: NSLayoutConstraint!
+    private var introOfferBannerTrailingConstraint: NSLayoutConstraint!
+    private var isTrialLabelVisible = true
     private lazy var compactSubscribeHeightConstraint =
         subscribeButton.heightAnchor.constraint(greaterThanOrEqualToConstant: 44.0)
 
@@ -123,14 +139,39 @@ final class LicenseProductChoiceCell: UITableViewCell, Reusable {
     }
 
     func setTrialAvailability(_ isAvailable: Bool) {
+        isTrialLabelVisible = isAvailable
         trialLabel.isHidden = !isAvailable
-        licenseProductButtonTopConstraintWithTrialLabel.isActive = isAvailable
-        licenseProductButtonTopConstraintWithoutTrialLabel.isActive = !isAvailable
+        updateLicenseProductButtonTopConstraint()
+    }
+
+    func setIntroOfferAvailability(_ isAvailable: Bool) {
+        introOfferBannerView.isHidden = !isAvailable
+        // The banner must leave the layout entirely when hidden:
+        // `isHidden` alone keeps its ~85pt frame participating in layout
+        introOfferBannerTopConstraint.isActive = isAvailable
+        introOfferBannerLeadingConstraint.isActive = isAvailable
+        introOfferBannerTrailingConstraint.isActive = isAvailable
+        trialLabelTopConstraintWithIntroOfferBanner.isActive = isAvailable
+        trialLabelTopConstraintWithoutIntroOfferBanner.isActive = !isAvailable
+        updateLicenseProductButtonTopConstraint()
+    }
+
+    func setIntroOfferLabelTitle(_ title: String?) {
+        introOfferBannerView.setTitle(title)
+    }
+
+    func setIntroOfferMessage(_ message: String?) {
+        introOfferBannerView.setMessage(message)
     }
 
     func setLicenseProduct(_ title: String?, _ price: String?) {
         licenseProductButton.productDescription = title
         licenseProductButton.productPrice = price
+    }
+
+    func setLicenseProductOfferPrice(_ title: String?, standardPrice: String?, offerPrice: String?) {
+        licenseProductButton.productDescription = title
+        licenseProductButton.setOfferPrice(standardPrice: standardPrice, offerPrice: offerPrice)
     }
 
     func setLoading(_ isLoading: Bool) {
@@ -146,6 +187,7 @@ final class LicenseProductChoiceCell: UITableViewCell, Reusable {
     func updateTheme(_ themeService: ThemeServiceProtocol) {
         themeService.setupTableCell(self)
         themeService.setupLabel(trialLabel)
+        introOfferBannerView.updateTheme(themeService)
         licenseProductButton.updateTheme(themeService)
     }
 
@@ -158,7 +200,14 @@ final class LicenseProductChoiceCell: UITableViewCell, Reusable {
         NSLayoutConstraint.activate(sharedConstraints)
         layout(for: traitCollection)
         setFonts(for: traitCollection)
+        // The initial state matches the pre-feature layout: no banner, trial label visible
+        setIntroOfferAvailability(false)
     }
+}
+
+// MARK: - LicenseProductChoiceCell + Layout
+
+extension LicenseProductChoiceCell {
 
     private func setupLayer() {
         layer.cornerRadius = 8.0
@@ -178,8 +227,9 @@ final class LicenseProductChoiceCell: UITableViewCell, Reusable {
         licenseProductButtonTopConstraintWithTrialLabel = licenseProductButton.topAnchor.constraint(equalTo: trialLabel.bottomAnchor, constant: isIpadTrait ? 32.0 : 24.0)
         licenseProductButtonTopConstraintWithoutTrialLabel = licenseProductButton.topAnchor.constraint(equalTo: container.topAnchor)
 
+        initializeIntroOfferBannerConstraints(container: container)
+
         sharedConstraints = [
-            trialLabel.topAnchor.constraint(equalTo: container.topAnchor),
             trialLabel.leadingAnchor.constraint(equalTo: container.leadingAnchor),
             trialLabel.trailingAnchor.constraint(equalTo: container.trailingAnchor),
 
@@ -239,10 +289,58 @@ final class LicenseProductChoiceCell: UITableViewCell, Reusable {
         ]
     }
 
+    /// Adds the intro offer banner and creates its constraints.
+    /// The banner constraints are managed by `setIntroOfferAvailability`,
+    /// so the banner participates in the layout only while it is visible.
+    private func initializeIntroOfferBannerConstraints(container: UILayoutGuide) {
+        contentView.addSubview(introOfferBannerView)
+
+        introOfferBannerTopConstraint = introOfferBannerView.topAnchor.constraint(equalTo: container.topAnchor)
+        introOfferBannerLeadingConstraint = introOfferBannerView.leadingAnchor.constraint(
+            equalTo: container.leadingAnchor
+        )
+        introOfferBannerTrailingConstraint = introOfferBannerView.trailingAnchor.constraint(
+            equalTo: container.trailingAnchor
+        )
+
+        licenseProductButtonTopConstraintWithBanner = licenseProductButton.topAnchor.constraint(
+            equalTo: introOfferBannerView.bottomAnchor,
+            constant: isIpadTrait ? 32.0 : 24.0
+        )
+
+        trialLabelTopConstraintWithIntroOfferBanner = trialLabel.topAnchor.constraint(
+            equalTo: introOfferBannerView.bottomAnchor,
+            constant: isIpadTrait ? 32.0 : 24.0
+        )
+        trialLabelTopConstraintWithoutIntroOfferBanner = trialLabel.topAnchor.constraint(equalTo: container.topAnchor)
+    }
+
+    /// Activates exactly one dropdown top constraint based on the current trial label
+    /// and banner visibility, so the dropdown never overlaps the banner.
+    private func updateLicenseProductButtonTopConstraint() {
+        NSLayoutConstraint.deactivate([
+            licenseProductButtonTopConstraintWithTrialLabel,
+            licenseProductButtonTopConstraintWithBanner,
+            licenseProductButtonTopConstraintWithoutTrialLabel
+        ])
+
+        let activeConstraint: NSLayoutConstraint
+        if isTrialLabelVisible {
+            activeConstraint = licenseProductButtonTopConstraintWithTrialLabel
+        } else if !introOfferBannerView.isHidden {
+            activeConstraint = licenseProductButtonTopConstraintWithBanner
+        } else {
+            activeConstraint = licenseProductButtonTopConstraintWithoutTrialLabel
+        }
+        NSLayoutConstraint.activate([activeConstraint])
+    }
+
     private func layout(for traitCollection: UITraitCollection) {
         let largeMetrics = traitCollection.isIpadTraitCollection && !usesCompactLayout
         let trialSpacing: CGFloat = usesCompactLayout ? 12.0 : (largeMetrics ? 32.0 : 24.0)
         licenseProductButtonTopConstraintWithTrialLabel.constant = trialSpacing
+        licenseProductButtonTopConstraintWithBanner.constant = trialSpacing
+        trialLabelTopConstraintWithIntroOfferBanner.constant = trialSpacing
 
         let buttonInset: CGFloat = usesCompactLayout ? 4.0 : 8.0
         subscribeButton.contentEdgeInsets = .init(top: buttonInset, left: 0, bottom: buttonInset, right: 0)
@@ -256,11 +354,7 @@ final class LicenseProductChoiceCell: UITableViewCell, Reusable {
         } else {
             NSLayoutConstraint.activate(iPhoneConstraints)
         }
-        if trialLabel.isHidden {
-            NSLayoutConstraint.activate([licenseProductButtonTopConstraintWithoutTrialLabel])
-        } else {
-            NSLayoutConstraint.activate([licenseProductButtonTopConstraintWithTrialLabel])
-        }
+        updateLicenseProductButtonTopConstraint()
     }
 
     private func setFonts(for traitCollection: UITraitCollection) {
@@ -272,6 +366,11 @@ final class LicenseProductChoiceCell: UITableViewCell, Reusable {
         subscribeButton.titleLabel?.font = buttonFont
         restorePurchaseButton.titleLabel?.font = buttonFont
     }
+}
+
+// MARK: - LicenseProductChoiceCell + Actions
+
+extension LicenseProductChoiceCell {
 
     @objc private final func productButtonTapped() {
         delegate?.productChoiceButtonTapped()
@@ -283,5 +382,10 @@ final class LicenseProductChoiceCell: UITableViewCell, Reusable {
 
     @objc private final func restoreButtonTapped() {
         delegate?.restorePurchaseButtonTapped()
+    }
+
+    private final func handleIntroOfferCrossTapped() {
+        setIntroOfferAvailability(false)
+        delegate?.introOfferBannerDismissed()
     }
 }

@@ -32,6 +32,9 @@ final class FreeLicenseStateTableView: UITableView, FreeLicenseStateTableViewPro
     private let themeService: ThemeServiceProtocol
     private var usesCompactLayout = false
 
+    /// Width the cached row heights were last measured at
+    private var lastLayoutWidth: CGFloat = 0.0
+
     /// Measured standard-height threshold: windows with at least this
     /// much available height keep the large tall-window layout (iPad); shorter
     /// wide windows (Duo unfolded) use compact metrics.
@@ -61,7 +64,12 @@ final class FreeLicenseStateTableView: UITableView, FreeLicenseStateTableViewPro
             insetsContentViewsToSafeArea = !compact
             (tableHeaderView as? PremiumFeaturesPagingView)?.usesCompactLayout = compact
             reloadData()
+        } else if bounds.width != lastLayoutWidth {
+            // Self-sized row heights are cached at the width of the last reloadData;
+            // re-measure when the width changes so wrapped texts are not truncated
+            reloadData()
         }
+        lastLayoutWidth = bounds.width
         layoutTableHeaderView()
     }
 
@@ -149,7 +157,18 @@ extension FreeLicenseStateTableView: UITableViewDataSource {
                     cell.setProductButtonTitle(String.localizedString("upgrade_lifetime_button_title"))
                 }
             cell.setTrialLabelTitle(model.getTrialDescriptionText())
-            cell.setLicenseProduct(model.selectedProductPeriod, model.selectedProductPrice)
+            cell.setIntroOfferAvailability(model.introOfferBannerIsAvailable)
+            cell.setIntroOfferLabelTitle(model.getIntroOfferBannerTitle())
+            cell.setIntroOfferMessage(model.getIntroOfferBannerMessage())
+            if let offerPrice = model.getSelectedProductOfferPrice() {
+                cell.setLicenseProductOfferPrice(
+                    model.selectedProductPeriod,
+                    standardPrice: offerPrice.standardPrice,
+                    offerPrice: offerPrice.offerPrice
+                )
+            } else {
+                cell.setLicenseProduct(model.selectedProductPeriod, model.selectedProductPrice)
+            }
             cell.updateTheme(themeService)
             cell.delegate = model
             return cell

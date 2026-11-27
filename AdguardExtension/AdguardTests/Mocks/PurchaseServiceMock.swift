@@ -45,6 +45,13 @@ class PurchaseServiceMock: PurchaseServiceProtocol {
 
     var products: [Product] = []
 
+    /// Intro offers per product id
+    var introOffers: [String: IntroOfferInfo] = [:]
+
+    func introOffer(forProductId productId: String) -> IntroOfferInfo? {
+        return introOffers[productId]
+    }
+
     func login(withAccessToken token: String?, state: String?) {
     }
 

@@ -43,6 +43,9 @@ class PurchaseAssistant {
     static let kPSNotificationReadyToPurchase = "kPSNotificationReadyToPurchase"
     static let kPSNotificationPremiumExpired = "kPSNotificationPremiumExpired"
 
+    /// Posted when introductory offer eligibility for any subscription group is fetched
+    static let kPSNotificationIntroOfferEligibilityChanged = "kPSNotificationIntroOfferEligibilityChanged"
+
     /// Cancel button tapped notification
     static let kPSNotificationCanceled = "kPSNotificationCanceled"
 

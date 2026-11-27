@@ -1,5 +1,5 @@
 /* Class = "UILabel"; text = "Code from the authentication app:"; ObjectID = "53G-qY-SZ5"; */
-"53G-qY-SZ5.text" = "Schlüssel aus der Authentifizierungs-App:";
+"53G-qY-SZ5.text" = "Code aus der Authentifizierungs-App:";
 
 /* Class = "UILabel"; text = "Log in"; ObjectID = "J8s-sG-FKu"; */
 "J8s-sG-FKu.text" = "Anmelden";
@@ -11,7 +11,7 @@
 "P6N-OK-fHG.text" = "Passwort:";
 
 /* Class = "UILabel"; text = "Log in with your AdGuard account or use social login"; ObjectID = "ZuM-Nn-uXv"; */
-"ZuM-Nn-uXv.text" = "Melden Sie sich mit Ihrem AdGuard-Konto an oder nutzen Sie Social Login";
+"ZuM-Nn-uXv.text" = "Melde dich mit deinem AdGuard-Konto an oder nutze Social Login";
 
 /* Class = "UIButton"; normalTitle = "Log in"; ObjectID = "bUa-fF-AXO"; */
 "bUa-fF-AXO.normalTitle" = "Anmelden";

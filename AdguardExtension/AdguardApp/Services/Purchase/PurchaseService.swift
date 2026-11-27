@@ -114,6 +114,10 @@ final class PurchaseService: NSObject, PurchaseServiceProtocol, SKPaymentTransac
     private var freeLifeTimeSubscription: SKProduct? { _atomicFreeLifeTimeSubscription.wrappedValue }
     @Atomic private var atomicFreeLifeTimeSubscription: SKProduct? = nil
 
+    // Introductory offer eligibility per subscription group identifier.
+    // A missing key means the eligibility is unknown; treat the user as not eligible.
+    @Atomic private var atomicIntroOfferEligibility: [String: Bool] = [:]
+
     private var loginService: LoginServiceProtocol
 
     private var standardPeriod: Period = (unit: PurchasePeriod.day, numberOfUnits: 7)
@@ -205,6 +209,15 @@ final class PurchaseService: NSObject, PurchaseServiceProtocol, SKPaymentTransac
                 return
             }
         }
+    }
+
+    func introOffer(forProductId productId: String) -> IntroOfferInfo? {
+        let product = productsToPurchase.first(where: { $0.productIdentifier == productId })
+        guard let product = product else {
+            DDLogInfo("(PurchaseService) introOffer - product with id \(productId) not found")
+            return nil
+        }
+        return introOfferInfo(of: product)
     }
 
     func requestNonConsumableFreePurchase() {
@@ -548,6 +561,12 @@ final class PurchaseService: NSObject, PurchaseServiceProtocol, SKPaymentTransac
             postNotification(PurchaseAssistant.kPSNotificationReadyToPurchase)
             productRequest = nil
         }
+
+        if isProPurchased {
+            DDLogInfo("(PurchaseService) productsRequest didReceive - user is pro, skip eligibility request")
+        } else {
+            updateIntroOfferEligibility()
+        }
     }
 
     func request(_ request: SKRequest, didFailWithError error: Error) {
@@ -728,6 +747,67 @@ final class PurchaseService: NSObject, PurchaseServiceProtocol, SKPaymentTransac
             let payment = SKMutablePayment(product: product!)
             payment.quantity = 1
             SKPaymentQueue.default().add(payment)
+        }
+    }
+
+    // MARK: introductory offer methods
+
+    /// Returns intro offer info of the product or nil if it has no offer or the user is not eligible for it.
+    /// The offer presence is determined by `introductoryPrice != nil` and not by the product trial period,
+    /// which is always non-nil due to the standard period fallback in `getPeriod`.
+    private func introOfferInfo(of product: SKProduct) -> IntroOfferInfo? {
+        guard let discount = product.introductoryPrice else {
+            DDLogDebug("(PurchaseService) introOfferInfo - product \(product.productIdentifier) has no introductory price")
+            return nil
+        }
+
+        let eligibilityKey = product.subscriptionGroupIdentifier ?? product.productIdentifier
+        let eligibility = _atomicIntroOfferEligibility.wrappedValue[eligibilityKey]
+        guard eligibility == true else {
+            DDLogDebug("(PurchaseService) introOfferInfo - product \(product.productIdentifier), cached eligibility: \(String(describing: eligibility))")
+            return nil
+        }
+
+        return IntroOfferInfoBuilder.build(discount: discount, productId: product.productIdentifier)
+    }
+
+    /// Requests intro offer eligibility for every subscription group that has products with an introductory price.
+    /// Groups with a cached eligibility value are skipped.
+    private func updateIntroOfferEligibility() {
+        let eligibilityKeys = Set(productsToPurchase.compactMap { product -> String? in
+            guard product.introductoryPrice != nil else { return nil }
+            return product.subscriptionGroupIdentifier ?? product.productIdentifier
+        })
+
+        for key in eligibilityKeys {
+            if _atomicIntroOfferEligibility.wrappedValue[key] != nil {
+                DDLogInfo("(PurchaseService) updateIntroOfferEligibility - skip group \(key), already cached")
+                continue
+            }
+            fetchIntroOfferEligibility(groupId: key)
+        }
+    }
+
+    /// Fetches intro offer eligibility for the subscription group with the StoreKit 2 API.
+    /// StoreKit 1 has no eligibility API, so this is the only async bridge in the project.
+    /// NOTE: `StoreKit.Product` must be fully qualified here because of the local `Product` typealias.
+    private func fetchIntroOfferEligibility(groupId: String) {
+        Task.detached(priority: .userInitiated) { [weak self] in
+            let eligible = await StoreKit.Product.SubscriptionInfo.isEligibleForIntroOffer(for: groupId)
+            guard let self = self else { return }
+
+            var eligibilityChanged = false
+            self._atomicIntroOfferEligibility.mutate {
+                if $0[groupId] != eligible {
+                    $0[groupId] = eligible
+                    eligibilityChanged = true
+                }
+            }
+
+            if eligibilityChanged {
+                DDLogInfo("(PurchaseService) intro offer eligibility changed for group \(groupId): \(eligible)")
+                self.postNotification(PurchaseAssistant.kPSNotificationIntroOfferEligibilityChanged)
+            }
         }
     }
 

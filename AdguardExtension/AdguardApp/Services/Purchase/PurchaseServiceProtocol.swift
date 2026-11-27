@@ -89,6 +89,12 @@ protocol PurchaseServiceProtocol: PurchaseStatusProtocol {
     func requestPurchase(productId: String)
 
     /**
+     returns introductory offer info for the product with specified id
+     or nil if the product has no introductory offer or the user is not eligible for it
+     */
+    func introOffer(forProductId productId: String) -> IntroOfferInfo?
+
+    /**
      requests a con-consumable free purchase
      */
     func requestNonConsumableFreePurchase()

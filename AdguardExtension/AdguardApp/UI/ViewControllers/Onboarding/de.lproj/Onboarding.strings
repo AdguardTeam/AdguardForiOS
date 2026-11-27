@@ -8,28 +8,28 @@
 "F7O-MB-LHu.text" = "AdGuard für Safari aktivieren";
 
 /* Class = "UILabel"; text = "Block Trackers"; ObjectID = "FDG-As-HDY"; */
-"FDG-As-HDY.text" = "Sperrt Tracking";
+"FDG-As-HDY.text" = "Tracker blockieren";
 
 /* Class = "UIButton"; normalTitle = "Video guide"; ObjectID = "GOu-4j-RcN"; */
 "GOu-4j-RcN.normalTitle" = "Videoanleitung";
 
 /* Class = "UILabel"; text = "Stop thousands of corporations from tracking your every move. Regain control of your online privacy."; ObjectID = "Mzf-WJ-CpC"; Note = "String must be less or equal 4 lines"; */
-"Mzf-WJ-CpC.text" = "Tausende von Unternehmen werden nie mehr jeden Ihrer Schritte verfolgen. Gewinnen Sie die Kontrolle über Ihre Online-Privatsphäre zurück.";
+"Mzf-WJ-CpC.text" = "Tausende von Unternehmen werden nie mehr jeden deiner Schritte verfolgen. So gewinnst du die Kontrolle über deine Online-Privatsphäre zurück.";
 
 /* Class = "UIButton"; normalTitle = "Continue"; ObjectID = "cMV-qC-ZdE"; */
 "cMV-qC-ZdE.normalTitle" = "Weiter";
 
 /* Class = "UILabel"; text = "Block Ads"; ObjectID = "hXU-wD-fbI"; */
-"hXU-wD-fbI.text" = "Sperrt Werbung";
+"hXU-wD-fbI.text" = "Werbung blockieren";
 
 /* Class = "UILabel"; text = "Block Annoyances"; ObjectID = "hf9-6r-TUk"; */
-"hf9-6r-TUk.text" = "Sperrt Belästigungen";
+"hf9-6r-TUk.text" = "Störende Elemente blockieren";
 
 /* Class = "UIButton"; normalTitle = "Continue"; ObjectID = "q8l-xM-B5q"; */
 "q8l-xM-B5q.normalTitle" = "Weiter";
 
 /* Class = "UILabel"; text = "AdGuard blocks ads in Safari on most websites. Enjoy faster web surfing without ads!"; ObjectID = "r3n-Il-Qe8"; Note = "String must be less or equal 4 lines"; */
-"r3n-Il-Qe8.text" = "AdGuard sperrt Werbung in Safari auf den meisten Websites. Genießen Sie schnelleres Surfen im Internet ohne Werbung!";
+"r3n-Il-Qe8.text" = "AdGuard blockiert Werbung in Safari auf den meisten Websites. Genieße schnelleres Surfen im Internet ohne Werbung!";
 
 /* Class = "UILabel"; text = "Use our collection of flexible filters to remove any type of content. Tune the filtering to your liking and surf the web your way."; ObjectID = "thP-lV-BhN"; Note = "String must be less or equal 4 lines"; */
-"thP-lV-BhN.text" = "Entfernen Sie jede Art von Inhalten mit unserer Sammlung flexibler Filter. Stellen Sie die Filterung nach Ihren Wünschen ein und surfen Sie so, wie es Ihnen gefällt.";
+"thP-lV-BhN.text" = "Nutze unsere Sammlung flexibler Filter, um jede Art von Inhalten zu entfernen. Passe die Filterung an deine Wünsche an und surfe im Internet, wie es dir gefällt.";

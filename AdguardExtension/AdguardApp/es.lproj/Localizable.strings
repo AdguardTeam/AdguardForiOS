@@ -130,6 +130,27 @@
 /* (GetProTableController) missing purchase alert message */
 "upgrade_missing_purchase_message" = "Los planes de suscripción no están disponibles. Por favor, comprueba tu conexión a Internet e inténtalo de nuevo.";
 
+/* (LicenseProductChoiceCell) title of the fixed introductory offer banner creative */
+"intro_offer_banner_title" = "Black Friday 2026";
+
+/* (LicenseProductChoiceCell) message of the fixed introductory offer banner creative */
+"intro_offer_banner_message" = "¡50% de descuento en el primer año! Para suscripciones anuales";
+
+/* (FreeLicenseStateTableViewModel) subscribe button title when a paid intro offer is active */
+"intro_offer_button_title" = "Suscribirse";
+
+/* (FreeLicenseStateTableViewModel) subscribe button secondary text when a paid intro offer is active, e.g. '$0.99 for 1 month, then $29.99/year' */
+"intro_offer_button_secondary_format" = "%@, luego %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary for a free trial, e.g. '7 days free' */
+"intro_offer_summary_free_trial_format" = "%@ gratis";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid up front, e.g. '$2.99 for 1 month' */
+"intro_offer_summary_pay_up_front_format" = "%@ para %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid as you go, e.g. '$0.99 per 1 month for 3 periods' */
+"intro_offer_summary_pay_as_you_go_format" = "%@ por %@ durante %d períodos";
+
 /* (LoginController) lost password button title */
 "lost_password" = "¿Olvidaste tu contraseña?";
 

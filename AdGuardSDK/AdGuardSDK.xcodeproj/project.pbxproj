@@ -3235,7 +3235,7 @@
 			repositoryURL = "https://github.com/AdguardTeam/SafariConverterLib";
 			requirement = {
 				kind = exactVersion;
-				version = 4.3.0;
+				version = 4.3.2;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

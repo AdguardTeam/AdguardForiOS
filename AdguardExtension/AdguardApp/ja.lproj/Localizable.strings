@@ -130,6 +130,27 @@
 /* (GetProTableController) missing purchase alert message */
 "upgrade_missing_purchase_message" = "料金プランは利用できません。インターネット接続環境を確認の上、再度お試しください。";
 
+/* (LicenseProductChoiceCell) title of the fixed introductory offer banner creative */
+"intro_offer_banner_title" = "ブラックフライデー 2026";
+
+/* (LicenseProductChoiceCell) message of the fixed introductory offer banner creative */
+"intro_offer_banner_message" = "初年度50%オフ！年間サブスクリプション対象";
+
+/* (FreeLicenseStateTableViewModel) subscribe button title when a paid intro offer is active */
+"intro_offer_button_title" = "サブスクライブする";
+
+/* (FreeLicenseStateTableViewModel) subscribe button secondary text when a paid intro offer is active, e.g. '$0.99 for 1 month, then $29.99/year' */
+"intro_offer_button_secondary_format" = "%@、その後 %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary for a free trial, e.g. '7 days free' */
+"intro_offer_summary_free_trial_format" = "%@無料";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid up front, e.g. '$2.99 for 1 month' */
+"intro_offer_summary_pay_up_front_format" = "%@/%@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid as you go, e.g. '$0.99 per 1 month for 3 periods' */
+"intro_offer_summary_pay_as_you_go_format" = "%@/%@×%d回";
+
 /* (LoginController) lost password button title */
 "lost_password" = "パスワードをお忘れですか？";
 

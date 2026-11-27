@@ -1,11 +1,11 @@
 /* Class = "UILabel"; text = "Please check this instruction:"; ObjectID = "2yq-tf-ruv"; */
-"2yq-tf-ruv.text" = "Bitte beachten Sie diese Anweisungen:";
+"2yq-tf-ruv.text" = "Sieh dir diese Anleitung an:";
 
 /* Class = "UIButton"; normalTitle = "Problem remains"; ObjectID = "3v5-h9-5E9"; */
 "3v5-h9-5E9.normalTitle" = "Problem besteht weiterhin";
 
 /* Class = "UILabel"; text = "Are you happy with AdGuard?"; ObjectID = "9GR-EN-yP2"; */
-"9GR-EN-yP2.text" = "Sind Sie mit AdGuard zufrieden?";
+"9GR-EN-yP2.text" = "Bist du mit AdGuard zufrieden?";
 
 /* Class = "UIButton"; normalTitle = "No, I have a problem"; ObjectID = "OhP-9I-o1V"; */
 "OhP-9I-o1V.normalTitle" = "Nein, ich habe ein Problem";

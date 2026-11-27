@@ -11,7 +11,7 @@
 "B4f-Bt-0w6.text" = "App bewerten";
 
 /* Class = "UILabel"; text = "Missed ads or broken sites"; ObjectID = "Con-9Z-LDc"; */
-"Con-9Z-LDc.text" = "Übersehene Werbung oder fehlerhafte Websites";
+"Con-9Z-LDc.text" = "Verpasste Werbung oder fehlerhafte Websites";
 
 /* Class = "UILabel"; text = "License"; ObjectID = "Ebc-Lf-9R1"; */
 "Ebc-Lf-9R1.text" = "Lizenz";
@@ -53,7 +53,7 @@
 "cWE-CY-2xl.text" = "Protokolle exportieren";
 
 /* Class = "UILabel"; text = "You can review the app in the App Store"; ObjectID = "csx-k8-Qg7"; */
-"csx-k8-Qg7.text" = "Sie können die App im App Store bewerten";
+"csx-k8-Qg7.text" = "Du kannst die App im App Store bewerten";
 
 /* Class = "UILabel"; text = "Frequently asked questions"; ObjectID = "dNj-vb-TQe"; */
 "dNj-vb-TQe.text" = "Häufig gestellte Fragen";
@@ -65,22 +65,22 @@
 "in9-YT-8ra.normalTitle" = "Bericht senden";
 
 /* Class = "UILabel"; text = "How to block ads with AdGuard"; ObjectID = "iwI-Gm-rAp"; */
-"iwI-Gm-rAp.text" = "So sperren Sie Werbeanzeigen mit AdGuard";
+"iwI-Gm-rAp.text" = "So blockierst du Werbung mit AdGuard";
 
 /* Class = "UILabel"; text = "Report a bug or submit a feature request"; ObjectID = "ow5-MW-Ued"; */
 "ow5-MW-Ued.text" = "Fehler melden oder Funktionsanfrage stellen";
 
 /* Class = "UILabel"; text = "If you've run into a problem or have a suggestion on how to improve AdGuard, tell us about it"; ObjectID = "pJU-2c-JHy"; */
-"pJU-2c-JHy.text" = "Haben Sie ein Problem oder einen Vorschlag? Teilen Sie uns mit!";
+"pJU-2c-JHy.text" = "Wenn du ein Problem hast oder weißt, wie wir AdGuard verbessern können, sag uns Bescheid";
 
 /* Class = "UILabel"; text = "Report incorrect blocking"; ObjectID = "q9f-Zw-7sc"; Note = "(Main Menu) Advanced Settings caption"; */
 "q9f-Zw-7sc.text" = "Fehlerhaftes Sperren melden";
 
 /* Class = "UILabel"; text = "You can export logs and send them to us in a convenient way for you"; ObjectID = "qDy-4e-MsZ"; */
-"qDy-4e-MsZ.text" = "Sie können Protokolle exportieren und uns auf eine für Sie geeignete Art und Weise zukommen lassen";
+"qDy-4e-MsZ.text" = "Du kannst Protokolle exportieren und sie uns auf einem für dich bequemen Weg zusenden";
 
 /* Class = "UILabel"; text = "Your email address:"; ObjectID = "rHj-Ne-4zA"; */
-"rHj-Ne-4zA.text" = "Ihre E-Mail-Adresse:";
+"rHj-Ne-4zA.text" = "Deine E-Mail-Adresse:";
 
 /* Class = "UILabel"; text = "Discuss"; ObjectID = "rlh-5H-fPk"; Note = "(Main Menu) Advanced Settings caption"; */
 "rlh-5H-fPk.text" = "Diskutieren";

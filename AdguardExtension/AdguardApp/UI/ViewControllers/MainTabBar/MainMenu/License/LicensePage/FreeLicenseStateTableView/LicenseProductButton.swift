@@ -32,8 +32,38 @@ class LicenseProductButton: UIButton {
 
     var productPrice: String? {
         didSet {
+            offerPriceParts = nil
+            productPriceLabel.attributedText = nil
             productPriceLabel.text = productPrice
         }
+    }
+
+    /// Offer price parts used when a paid intro offer is active. Takes precedence over `productPrice`.
+    private var offerPriceParts: (standardPrice: String, offerPrice: String)?
+
+    /// Displays the standard price struck through followed by the offer price.
+    /// The attributed text is rebuilt with the current label font, so it follows trait changes.
+    func setOfferPrice(standardPrice: String?, offerPrice: String?) {
+        guard let standardPrice = standardPrice, let offerPrice = offerPrice else {
+            offerPriceParts = nil
+            // Fall back to the plain price, so the label never blanks out
+            productPriceLabel.attributedText = nil
+            productPriceLabel.text = productPrice
+            return
+        }
+
+        offerPriceParts = (standardPrice: standardPrice, offerPrice: offerPrice)
+        applyOfferPrice()
+    }
+
+    private func applyOfferPrice() {
+        guard let offerPriceParts = offerPriceParts else { return }
+
+        productPriceLabel.attributedText = OfferPriceFormatter.offerPriceString(
+            standardPrice: offerPriceParts.standardPrice,
+            offerPrice: offerPriceParts.offerPrice,
+            font: productPriceLabel.font
+        )
     }
 
     var usesCompactLayout = false {
@@ -183,5 +213,8 @@ class LicenseProductButton: UIButton {
         let buttonFont = UIFont.systemFont(ofSize: fontSize, weight: .regular)
         productDescriptionLabel.font = buttonFont
         productPriceLabel.font = buttonFont
+
+        // The offer price runs must follow the new label font
+        applyOfferPrice()
     }
 }

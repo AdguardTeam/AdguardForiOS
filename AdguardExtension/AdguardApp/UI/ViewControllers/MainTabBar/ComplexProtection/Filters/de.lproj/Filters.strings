@@ -7,14 +7,17 @@
 /* Class = "UILabel"; text = "Name:"; ObjectID = "Cyn-cw-Zrm"; */
 "Cyn-cw-Zrm.text" = "Name:";
 
+/* Class = "UITextField"; placeholder = "https://example.com"; ObjectID = "Fwl-LI-5Fu"; Note = "(Add Custom Filter) url hint"; */
+"Fwl-LI-5Fu.placeholder" = "https://example.com";
+
 /* Class = "UILabel"; text = "AdGuard is disabled for the websites from this list"; ObjectID = "Gg8-4u-qvU"; */
-"Gg8-4u-qvU.text" = "AdGuard wird auf Websites aus dieser Liste nicht funktionieren";
+"Gg8-4u-qvU.text" = "AdGuard ist für die Websites auf dieser Liste deaktiviert";
 
 /* Class = "UILabel"; text = "Filters"; ObjectID = "Lq2-mi-McV"; */
 "Lq2-mi-McV.text" = "Filter";
 
 /* Class = "UILabel"; text = "New custom filter"; ObjectID = "NsT-wt-1hd"; Note = "(New Custom Filter Details)"; */
-"NsT-wt-1hd.text" = "Neuer benutzerdefinierter Filter";
+"NsT-wt-1hd.text" = "Neuer eigener Filter";
 
 /* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "OpB-AR-Og7"; Note = "(AddCustomFilterController) cancel button"; */
 "OpB-AR-Og7.normalTitle" = "Abbrechen";
@@ -32,7 +35,7 @@
 "Z16-OR-tjl.text" = "Filter-URL:";
 
 /* Class = "UILabel"; text = "Allowlist"; ObjectID = "f3z-Yh-zY2"; */
-"f3z-Yh-zY2.text" = "Positivliste";
+"f3z-Yh-zY2.text" = "Freigabeliste";
 
 /* Class = "UIButton"; normalTitle = "Add"; ObjectID = "kCb-lJ-BLL"; */
 "kCb-lJ-BLL.normalTitle" = "Hinzufügen";

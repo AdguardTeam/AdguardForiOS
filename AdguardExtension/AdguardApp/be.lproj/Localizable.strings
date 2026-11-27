@@ -130,6 +130,27 @@
 /* (GetProTableController) missing purchase alert message */
 "upgrade_missing_purchase_message" = "Планы падпіскі недаступныя. Праверце падключэнне да Інтэрнэту і паўтарыце спробу.";
 
+/* (LicenseProductChoiceCell) title of the fixed introductory offer banner creative */
+"intro_offer_banner_title" = "Чорная пятніца 2026";
+
+/* (LicenseProductChoiceCell) message of the fixed introductory offer banner creative */
+"intro_offer_banner_message" = "Зніжка 50% на першы год! Для гадавых падпісак";
+
+/* (FreeLicenseStateTableViewModel) subscribe button title when a paid intro offer is active */
+"intro_offer_button_title" = "Падпісацца";
+
+/* (FreeLicenseStateTableViewModel) subscribe button secondary text when a paid intro offer is active, e.g. '$0.99 for 1 month, then $29.99/year' */
+"intro_offer_button_secondary_format" = "%@, затым %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary for a free trial, e.g. '7 days free' */
+"intro_offer_summary_free_trial_format" = "%@ бясплатна";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid up front, e.g. '$2.99 for 1 month' */
+"intro_offer_summary_pay_up_front_format" = "%@ за %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid as you go, e.g. '$0.99 per 1 month for 3 periods' */
+"intro_offer_summary_pay_as_you_go_format" = "%@ за %@ на працягу %d перыядаў";
+
 /* (LoginController) lost password button title */
 "lost_password" = "Згубілі пароль?";
 
@@ -308,7 +329,7 @@
 "theme_header_title" = "Тэма";
 
 /* (AdvancedSettingsController) "Other" header view title*/
-"other_header_title" = "Іншыя";
+"other_header_title" = "Іншае";
 
 /* (AdvancedSettingsController) Content blocker description text */
 "cb_description_common" = "6 блакіроўшчыкаў кантэнту, кожны з колькасцю правіл да 50 000";
@@ -335,7 +356,7 @@
 "cb_screen_content_blockers_social_name" = "Сацыяльныя";
 
 /* (ContentBlockersTableController) - Other content blocker name */
-"cb_screen_content_blockers_other_name" = "Іншыя";
+"cb_screen_content_blockers_other_name" = "Іншае";
 
 /* (ContentBlockersTableController) - Custom content blocker name */
 "cb_screen_content_blockers_custom_name" = "Карыстальніцкія";

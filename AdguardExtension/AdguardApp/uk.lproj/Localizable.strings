@@ -130,6 +130,27 @@
 /* (GetProTableController) missing purchase alert message */
 "upgrade_missing_purchase_message" = "Передплати недоступні. Будь ласка, перевірте з'єднання з інтернетом та спробуйте ще раз.";
 
+/* (LicenseProductChoiceCell) title of the fixed introductory offer banner creative */
+"intro_offer_banner_title" = "Чорна п'ятниця 2026";
+
+/* (LicenseProductChoiceCell) message of the fixed introductory offer banner creative */
+"intro_offer_banner_message" = "Знижка 50% на перший рік! Для річних підписок";
+
+/* (FreeLicenseStateTableViewModel) subscribe button title when a paid intro offer is active */
+"intro_offer_button_title" = "Додати";
+
+/* (FreeLicenseStateTableViewModel) subscribe button secondary text when a paid intro offer is active, e.g. '$0.99 for 1 month, then $29.99/year' */
+"intro_offer_button_secondary_format" = "%@, потім %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary for a free trial, e.g. '7 days free' */
+"intro_offer_summary_free_trial_format" = "%@ безкоштовно";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid up front, e.g. '$2.99 for 1 month' */
+"intro_offer_summary_pay_up_front_format" = "%@ за %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid as you go, e.g. '$0.99 per 1 month for 3 periods' */
+"intro_offer_summary_pay_as_you_go_format" = "%@ за %@ протягом %d періодів";
+
 /* (LoginController) lost password button title */
 "lost_password" = "Забули пароль?";
 
@@ -210,6 +231,12 @@
 
 /* (UserFilterController) add whitelist domain button title */
 "add_whitelist_domain_title" = "Додати домен";
+
+/* (UserFilterController) add blacklist rule placeholder */
+"add_blacklist_rule_placeholder" = "||example.org^";
+
+/* (UserFilterController) add whitelist domain placeholder */
+"add_whitelist_domain_placeholder" = "example.org";
 
 /* (UserFilterController) add wifi name placeholder */
 "add_wifi_name_placeholder" = "Назва Wi-Fi";
@@ -305,7 +332,7 @@
 "theme_header_title" = "Тема";
 
 /* (AdvancedSettingsController) "Other" header view title*/
-"other_header_title" = "Інші";
+"other_header_title" = "Інше";
 
 /* (AdvancedSettingsController) Content blocker description text */
 "cb_description_common" = "6 блокувальників вмісту, кожен містить до 50 тисяч правил";
@@ -332,7 +359,7 @@
 "cb_screen_content_blockers_social_name" = "Соціальні";
 
 /* (ContentBlockersTableController) - Other content blocker name */
-"cb_screen_content_blockers_other_name" = "Інші";
+"cb_screen_content_blockers_other_name" = "Інше";
 
 /* (ContentBlockersTableController) - Custom content blocker name */
 "cb_screen_content_blockers_custom_name" = "Власні";
