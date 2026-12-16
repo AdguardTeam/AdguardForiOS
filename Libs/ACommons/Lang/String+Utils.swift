@@ -47,7 +47,10 @@ extension NSMutableAttributedString {
         style.lineBreakMode = lineBreakMode
 
         let format = NSMutableString(string: html)
-        let wrapped = "<span style=\"font-family: -apple-system; font-size: \(fontSize); color: \(color.hex())\">\(format)</span>"
+        // The importer drops #RRGGBBAA, so <b> and <strong> fall back to a dynamic label color.
+        // A light color-scheme plus a 6-digit color keeps the caller's color on those runs.
+        let rgb = String(color.hex().prefix(7))
+        let wrapped = "<style>body, b, strong { color-scheme: light; color: \(rgb); }</style><span style=\"font-family: -apple-system; font-size: \(fontSize);\">\(format)</span>"
         guard let htmlData = wrapped.data(using: .utf8) else { return nil}
 
         guard let resultText = try? NSMutableAttributedString(
@@ -85,8 +88,32 @@ extension NSMutableAttributedString {
         }
 
         resultText.addAttributes([NSAttributedString.Key.paragraphStyle : style], range: NSRange(location: 0, length: resultText.length))
+        applyForegroundColor(in: resultText, with: color)
 
         return resultText
+    }
+
+    /// The HTML importer converts CSS colors into plain UIColors resolved at import time,
+    /// so a dynamic color passed by the caller gets pinned to the trait variant that was current
+    /// during the import and stops adapting to appearance changes (e.g. rendered while the system
+    /// was in dark mode, then displayed in light mode).
+    /// Re-applying the caller's color object to every visible run keeps dynamic colors resolving
+    /// at draw time and also covers runs the importer left uncolored.
+    /// Runs with a link attribute keep the importer's link color.
+    /// This helper serves the app's own localized HTML (plain text plus <b>/<strong> and <a> tags);
+    /// none of the call sites use inline HTML colors, so overriding imported colors is safe.
+    private static func applyForegroundColor(in string: NSMutableAttributedString, with color: UIColor) {
+        var rangesToColor = [NSRange]()
+        let fullRange = NSRange(location: 0, length: string.length)
+        string.enumerateAttributes(in: fullRange, options: []) { attributes, range, _ in
+            guard attributes[NSAttributedString.Key.link] == nil else { return }
+            let chunk = string.attributedSubstring(from: range).string
+            guard chunk.contains(where: { !$0.isWhitespace }) else { return }
+            rangesToColor.append(range)
+        }
+        for range in rangesToColor {
+            string.addAttribute(NSAttributedString.Key.foregroundColor, value: color, range: range)
+        }
     }
 }
 

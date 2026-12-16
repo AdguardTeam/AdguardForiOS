@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 54;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -1874,7 +1874,7 @@
 			packageReferences = (
 				D0B01EF226B1753A00F67AD2 /* XCRemoteSwiftPackageReference "SQLite.swift" */,
 				D049E9CE26B17B2100B8088B /* XCRemoteSwiftPackageReference "Zip" */,
-				7E966B8926C27E68006B57BD /* XCRemoteSwiftPackageReference "DnsLibs" */,
+				7E966B8926C27E68006B57BD /* XCRemoteSwiftPackageReference "dns-libs" */,
 				7E16F29626FA0E5E00383410 /* XCRemoteSwiftPackageReference "swift-collections" */,
 				D70B17F02D11F287000A827C /* XCRemoteSwiftPackageReference "SafariConverterLib" */,
 			);
@@ -3206,7 +3206,7 @@
 				minimumVersion = 1.0.1;
 			};
 		};
-		7E966B8926C27E68006B57BD /* XCRemoteSwiftPackageReference "DnsLibs" */ = {
+		7E966B8926C27E68006B57BD /* XCRemoteSwiftPackageReference "dns-libs" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "core.dns-libs";
 			requirement = {
@@ -3235,7 +3235,7 @@
 			repositoryURL = "https://github.com/AdguardTeam/SafariConverterLib";
 			requirement = {
 				kind = exactVersion;
-				version = 4.3.2;
+				version = 4.3.4;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -3258,7 +3258,7 @@
 		};
 		D0DA0A282718567F007681B2 /* AGDnsProxy */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 7E966B8926C27E68006B57BD /* XCRemoteSwiftPackageReference "DnsLibs" */;
+			package = 7E966B8926C27E68006B57BD /* XCRemoteSwiftPackageReference "dns-libs" */;
 			productName = AGDnsProxy;
 		};
 		D70B17962D0CBBFD000A827C /* ContentBlockerConverter */ = {

@@ -60,6 +60,13 @@ final class StartupService : NSObject {
         purchaseService.start()
         locator.addService(service: purchaseService)
 
+        let promotionService: PromotionServiceProtocol = PromotionService(
+            requestSender: httpRequestService.requestSender,
+            keychain: KeychainService(resources: sharedResources),
+            productInfo: productInfo
+        )
+        locator.addService(service: promotionService)
+
         let sharedUrls: SharedStorageUrlsProtocol = SharedStorageUrls()
         let preloadedFilesManager = PreloadedFilesManager(sharedStorageUrls: sharedUrls)
         try! preloadedFilesManager.processPreloadedFiles()

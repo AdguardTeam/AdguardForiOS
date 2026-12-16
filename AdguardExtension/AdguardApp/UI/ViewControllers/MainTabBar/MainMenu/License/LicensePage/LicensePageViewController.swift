@@ -51,6 +51,7 @@ final class LicensePageViewController: UIViewController {
     private let configuration: ConfigurationServiceProtocol = ServiceLocator.shared.getService()!
     private let purchaseService: PurchaseServiceProtocol = ServiceLocator.shared.getService()!
     private let productInfo: ADProductInfoProtocol = ServiceLocator.shared.getService()!
+    private let promotionService: PromotionServiceProtocol = ServiceLocator.shared.getService()!
     private let resources: AESharedResourcesProtocol = ServiceLocator.shared.getService()!
 
     /* Segue identifiers */
@@ -126,7 +127,7 @@ final class LicensePageViewController: UIViewController {
     private func setupView() {
         switch state {
         case .free:
-            freeModel = FreeLicenseStateTableViewModel(purchaseService: purchaseService, productInfo: productInfo)
+            freeModel = FreeLicenseStateTableViewModel(purchaseService: purchaseService, productInfo: productInfo, promotionService: promotionService)
             freeModel?.presentor = self
             let freeView = FreeLicenseStateTableView(model: freeModel!, themeService: themeService)
             freeView.updateTheme()

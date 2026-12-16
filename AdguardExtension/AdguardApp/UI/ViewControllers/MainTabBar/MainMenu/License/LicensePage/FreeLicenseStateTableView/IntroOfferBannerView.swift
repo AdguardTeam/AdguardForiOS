@@ -18,7 +18,7 @@
 
 import UIKit
 
-/// Banner that displays a fixed introductory offer creative for the selected product.
+/// Banner that displays the backend promotion campaign texts when an introductory offer is available.
 /// The layout follows the snack pattern from the VPN app (ConstructITIBB):
 /// the leading icon and the trailing cross are laid out in line with the text block,
 /// their glyph heights match the title line height instead of a fixed icon size.

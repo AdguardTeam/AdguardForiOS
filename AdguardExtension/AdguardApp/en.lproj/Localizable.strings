@@ -130,12 +130,6 @@
 /* (GetProTableController) missing purchase alert message */
 "upgrade_missing_purchase_message" = "Subscription plans are not available. Please check your Internet connection and try again.";
 
-/* (LicenseProductChoiceCell) title of the fixed introductory offer banner creative */
-"intro_offer_banner_title" = "Black Friday 2026";
-
-/* (LicenseProductChoiceCell) message of the fixed introductory offer banner creative */
-"intro_offer_banner_message" = "50% off the first year! For annual subscriptions";
-
 /* (FreeLicenseStateTableViewModel) subscribe button title when a paid intro offer is active */
 "intro_offer_button_title" = "Subscribe";
 

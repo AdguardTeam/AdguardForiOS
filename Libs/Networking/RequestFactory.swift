@@ -38,4 +38,11 @@ public struct RequestFactory {
             request: InAppPurchaseReceiptHashRequest(appId: appId, inAppPurchaseBase64Receipt: inAppPurchaseBase64Receipt),
             parser: InAppPurchaseReceiptHashParser())
     }
+
+    /// Returns active promotion campaign request config
+    static func activePromotionConfig(appId: String, appName: String, appVersion: String, locale: String) -> RequestConfig<ActivePromotionParser> {
+        return RequestConfig<ActivePromotionParser>(
+            request: ActivePromotionRequest(appId: appId, appName: appName, appVersion: appVersion, locale: locale),
+            parser: ActivePromotionParser())
+    }
 }

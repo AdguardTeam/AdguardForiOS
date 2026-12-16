@@ -135,8 +135,16 @@ final class DnsUserRulesTableModel: UserRulesTableModelProtocol {
     func modifyRule(_ oldRuleText: String, newRule: UserRule, at indexPath: IndexPath) throws {
         try dnsProtection.modifyRule(oldRuleText, newRule, for: type)
         dnsConfigAssistant.applyDnsPreferences(for: .modifiedDnsRules, completion: nil)
+        let rulesCountBefore = modelProvider.rules.count
         modelProvider.modifyRule(oldRuleText, newRule: newRule)
-        delegate?.rulesChanged(at: [indexPath])
+
+        // While searching, the modified rule may no longer match the search string and drops out of the list.
+        // Its row must be deleted then, reloading it would be an invalid table view batch update
+        if modelProvider.rules.count < rulesCountBefore {
+            delegate?.rulesRemoved(at: [indexPath])
+        } else {
+            delegate?.rulesChanged(at: [indexPath])
+        }
     }
 
     func turn(rules: [String], for indexPaths: [IndexPath], on: Bool) {

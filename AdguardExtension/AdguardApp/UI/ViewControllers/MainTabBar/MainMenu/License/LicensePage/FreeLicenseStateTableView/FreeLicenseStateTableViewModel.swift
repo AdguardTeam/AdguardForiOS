@@ -53,10 +53,11 @@ final class FreeLicenseStateTableViewModel: FreeLicenseStateTableViewModelProtoc
     }
 
     /// The banner is not tied to the selected product: it is shown when any subscription product
-    /// has an eligible PAID intro offer (pay up front or pay as you go) and the user has not dismissed it.
+    /// has an eligible PAID intro offer (pay up front or pay as you go), the backend has an active
+    /// promotion campaign and the user has not dismissed the banner.
     /// A free trial alone must not show the banner.
     var introOfferBannerIsAvailable: Bool {
-        guard !bannerDismissed else { return false }
+        guard !bannerDismissed, activePromotion != nil else { return false }
 
         let subscriptionProductIds = purchaseService.products
             .filter { $0.type == .subscription }
@@ -82,6 +83,7 @@ final class FreeLicenseStateTableViewModel: FreeLicenseStateTableViewModelProtoc
 
     private let purchaseService: PurchaseServiceProtocol
     private let productInfo: ADProductInfoProtocol
+    private let promotionService: PromotionServiceProtocol
 
     private var purchaseObserver: NotificationToken?
 
@@ -93,11 +95,25 @@ final class FreeLicenseStateTableViewModel: FreeLicenseStateTableViewModelProtoc
     /// so the dismissal is not remembered across screen entries.
     private var bannerDismissed = false
 
+    /// Promotion campaign received from the backend. Its texts are displayed in the intro offer banner.
+    private var promotion: PromotionCampaign?
+
+    /// The campaign window is re-checked on every read, the campaign may expire while the screen is open
+    private var activePromotion: PromotionCampaign? {
+        guard let promotion = promotion, promotion.isActive(at: Date()) else { return nil }
+        return promotion
+    }
+
     // MARK: - Public methods
 
-    init(purchaseService: PurchaseServiceProtocol, productInfo: ADProductInfoProtocol) {
+    init(
+        purchaseService: PurchaseServiceProtocol,
+        productInfo: ADProductInfoProtocol,
+        promotionService: PromotionServiceProtocol
+    ) {
         self.purchaseService = purchaseService
         self.productInfo = productInfo
+        self.promotionService = promotionService
         selectedProduct = purchaseService.standardProduct
 
         purchaseObserver = NotificationCenter.default.observe(name: Notification.Name(PurchaseAssistant.kPurchaseServiceNotification), object: nil, queue: .main) { [weak self] note in
@@ -106,6 +122,8 @@ final class FreeLicenseStateTableViewModel: FreeLicenseStateTableViewModelProtoc
                 self?.presentor?.purchaseStatusChanged()
             }
         }
+
+        fetchPromotion()
     }
 
     func selectProduct(with id: String) {
@@ -173,17 +191,17 @@ final class FreeLicenseStateTableViewModel: FreeLicenseStateTableViewModelProtoc
         return resultString
     }
 
+    /// The banner texts come from the backend promotion campaign, they do not depend on the offer data
     func getIntroOfferBannerTitle() -> String? {
         guard introOfferBannerIsAvailable else { return nil }
 
-        return String.localizedString("intro_offer_banner_title")
+        return activePromotion?.title
     }
 
-    /// The banner displays a fixed pre-made creative, its content does not depend on the offer data
     func getIntroOfferBannerMessage() -> String? {
         guard introOfferBannerIsAvailable else { return nil }
 
-        return String.localizedString("intro_offer_banner_message")
+        return activePromotion?.message
     }
 
     func getOfferSummaryText() -> String? {
@@ -251,6 +269,25 @@ final class FreeLicenseStateTableViewModel: FreeLicenseStateTableViewModelProtoc
     }
 
     // MARK: - Private methods
+
+    /// Requests the promotion campaign in parallel with the intro offer eligibility flow.
+    /// The service calls the completion on its own queue, so the result is applied on the main queue,
+    /// and the banner is refreshed the same way as on the intro offer eligibility change.
+    private func fetchPromotion() {
+        guard !purchaseService.isProPurchased else {
+            DDLogInfo("(FreeLicenseStateTableViewModel) Pro is purchased, skipping the promotion request")
+            return
+        }
+
+        promotionService.fetchActivePromotion { [weak self] campaign in
+            DispatchQueue.main.async {
+                guard let self = self else { return }
+                DDLogInfo("(FreeLicenseStateTableViewModel) promotion received: \(campaign?.name ?? "nil")")
+                self.promotion = campaign
+                self.tableView?.updateSubscriptionInfo()
+            }
+        }
+    }
 
     /// Builds the offer summary text, e.g. "7 days free", "$2.99 for 1 month", "$0.99 per 1 month for 3 months"
     private func getIntroOfferSummaryText(for offer: IntroOfferInfo) -> String {

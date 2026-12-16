@@ -7,49 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		B4D5000000000000000000FB /* OfferPriceFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000FA /* OfferPriceFormatter.swift */; };
-		B4D5000000000000000000FC /* OfferPriceFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000FA /* OfferPriceFormatter.swift */; };
-		B4D5000000000000000000FD /* OfferPriceFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000FA /* OfferPriceFormatter.swift */; };
-		B4D5000000000000000000FF /* OfferPriceFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000FE /* OfferPriceFormatterTests.swift */; };
-		B4D5000000000000000000F9 /* OfferTextsViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000F8 /* OfferTextsViewModelTests.swift */; };
-		B4D5000000000000000000F3 /* FreeLicenseStateTableViewModelProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000F2 /* FreeLicenseStateTableViewModelProtocol.swift */; };
-		B4D5000000000000000000F4 /* FreeLicenseStateTableViewModelProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000F2 /* FreeLicenseStateTableViewModelProtocol.swift */; };
-		B4D5000000000000000000F5 /* FreeLicenseStateTableViewModelProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000F2 /* FreeLicenseStateTableViewModelProtocol.swift */; };
-		B4D5000000000000000000F7 /* ProductPickerViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000F6 /* ProductPickerViewModelTests.swift */; };
-		B4D5000000000000000000E8 /* LicenseProductChoiceCellLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000E7 /* LicenseProductChoiceCellLayoutTests.swift */; };
-		B4D5000000000000000000D3 /* Localizable.stringsdict in Resources */ = {isa = PBXBuildFile; fileRef = 7EC35AAF230D8EC100D9B959 /* Localizable.stringsdict */; };
-		B4D5000000000000000000E6 /* IntroOfferBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000E3 /* IntroOfferBannerView.swift */; };
-		B4D5000000000000000000E4 /* IntroOfferBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000E3 /* IntroOfferBannerView.swift */; };
-		B4D5000000000000000000E5 /* IntroOfferBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000E3 /* IntroOfferBannerView.swift */; };
-		B4D5000000000000000000D2 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 659E59751BC6D82700FA2384 /* Localizable.strings */; };
-		B4D5000000000000000000A1 /* IntroOfferInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000001 /* IntroOfferInfo.swift */; };
-		B4D5000000000000000000A2 /* IntroOfferInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000001 /* IntroOfferInfo.swift */; };
-		B4D5000000000000000000A3 /* IntroOfferInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000001 /* IntroOfferInfo.swift */; };
-		B4D5000000000000000000A4 /* IntroOfferInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000001 /* IntroOfferInfo.swift */; };
-		B4D5000000000000000000A5 /* IntroOfferInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000001 /* IntroOfferInfo.swift */; };
-		B4D5000000000000000000A6 /* IntroOfferInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000001 /* IntroOfferInfo.swift */; };
-		B4D5000000000000000000A7 /* IntroOfferInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000001 /* IntroOfferInfo.swift */; };
-		B4D5000000000000000000A8 /* IntroOfferInfoBuilderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000002 /* IntroOfferInfoBuilderTests.swift */; };
-		B4D5000000000000000000A9 /* FreeLicenseStateTableViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000003 /* FreeLicenseStateTableViewModelTests.swift */; };
-		B4D5000000000000000000B1 /* FreeLicenseStateTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD46422754D6EF006E1E6C /* FreeLicenseStateTableView.swift */; };
-		B4D5000000000000000000B2 /* LicenseProductChoiceCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD465B27552EEE006E1E6C /* LicenseProductChoiceCell.swift */; };
-		B4D5000000000000000000B3 /* LicenseProductButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD466127553187006E1E6C /* LicenseProductButton.swift */; };
-		B4D5000000000000000000B4 /* PremiumFeaturesPagingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD464F2754E90C006E1E6C /* PremiumFeaturesPagingView.swift */; };
-		B4D5000000000000000000B5 /* PremiumFeatureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD46472754DBE7006E1E6C /* PremiumFeatureView.swift */; };
-		B4D5000000000000000000B6 /* LicenseSubscriptionTermsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD465E27552F00006E1E6C /* LicenseSubscriptionTermsCell.swift */; };
-		B4D5000000000000000000B7 /* PremiumFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD465527550376006E1E6C /* PremiumFeature.swift */; };
-		B4D5000000000000000000B8 /* ThemeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09E9643216CB14A00313AB1 /* ThemeService.swift */; };
-		B4D5000000000000000000B9 /* ServiceLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F9117521303E4C006DF0D3 /* ServiceLocator.swift */; };
-		B4D5000000000000000000C1 /* AGPageControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD46522754EEB1006E1E6C /* AGPageControl.swift */; };
-		B4D5000000000000000000C2 /* RoundRectButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = D077D5F42139774E00D3D5B3 /* RoundRectButton.swift */; };
-		B4D5000000000000000000C3 /* ThemableLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09E9647216CE5E400313AB1 /* ThemableLabel.swift */; };
-		B4D5000000000000000000C4 /* ThemableImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09E9645216CE10F00313AB1 /* ThemableImageView.swift */; };
-		B4D5000000000000000000C5 /* ThemableButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EB55269242243C1000498CC /* ThemableButton.swift */; };
-		B4D5000000000000000000C6 /* Reusable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E92753E26C67ABA007B2C80 /* Reusable.swift */; };
-		B4D5000000000000000000C7 /* UITraitEnvironment+Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E86A9B626CBB591000B395F /* UITraitEnvironment+Utils.swift */; };
-		B4D5000000000000000000C8 /* UITraitCollection+Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD464A2754E144006E1E6C /* UITraitCollection+Utils.swift */; };
-		B4D5000000000000000000C9 /* UITableView+Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E3FEFB326CD3AB60080EC03 /* UITableView+Utils.swift */; };
-		B4D5000000000000000000D1 /* FreeLicenseStateTableViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD465827550B9F006E1E6C /* FreeLicenseStateTableViewModel.swift */; };
 		18A57270C563BE50D80B8E88 /* ConnectivityAssistWarningController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11F35291588C066F35B610E1 /* ConnectivityAssistWarningController.swift */; };
 		24037B0625874F7000C4F195 /* DNSSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24037B0525874F7000C4F195 /* DNSSettings.swift */; };
 		24037B0725874F7000C4F195 /* DNSSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24037B0525874F7000C4F195 /* DNSSettings.swift */; };
@@ -1435,6 +1392,72 @@
 		B2C8E9902716ECA100ACDED8 /* PurchaseAssistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2C8E9772716E4AD00ACDED8 /* PurchaseAssistant.swift */; };
 		B2C8E9A42716FDF500ACDED8 /* Setapp in Frameworks */ = {isa = PBXBuildFile; productRef = B2C8E9A32716FDF500ACDED8 /* Setapp */; };
 		B2C8E9A52716FECB00ACDED8 /* AdGuardDependencies.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B2C8E9982716FDB300ACDED8 /* AdGuardDependencies.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
+		B4D5000000000000000000A1 /* IntroOfferInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000001 /* IntroOfferInfo.swift */; };
+		B4D5000000000000000000A2 /* IntroOfferInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000001 /* IntroOfferInfo.swift */; };
+		B4D5000000000000000000A3 /* IntroOfferInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000001 /* IntroOfferInfo.swift */; };
+		B4D5000000000000000000A4 /* IntroOfferInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000001 /* IntroOfferInfo.swift */; };
+		B4D5000000000000000000A5 /* IntroOfferInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000001 /* IntroOfferInfo.swift */; };
+		B4D5000000000000000000A6 /* IntroOfferInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000001 /* IntroOfferInfo.swift */; };
+		B4D5000000000000000000A7 /* IntroOfferInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000001 /* IntroOfferInfo.swift */; };
+		B4D5000000000000000000A8 /* IntroOfferInfoBuilderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000002 /* IntroOfferInfoBuilderTests.swift */; };
+		B4D5000000000000000000A9 /* FreeLicenseStateTableViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000003 /* FreeLicenseStateTableViewModelTests.swift */; };
+		B4D5000000000000000000B1 /* FreeLicenseStateTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD46422754D6EF006E1E6C /* FreeLicenseStateTableView.swift */; };
+		B4D5000000000000000000B2 /* LicenseProductChoiceCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD465B27552EEE006E1E6C /* LicenseProductChoiceCell.swift */; };
+		B4D5000000000000000000B3 /* LicenseProductButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD466127553187006E1E6C /* LicenseProductButton.swift */; };
+		B4D5000000000000000000B4 /* PremiumFeaturesPagingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD464F2754E90C006E1E6C /* PremiumFeaturesPagingView.swift */; };
+		B4D5000000000000000000B5 /* PremiumFeatureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD46472754DBE7006E1E6C /* PremiumFeatureView.swift */; };
+		B4D5000000000000000000B6 /* LicenseSubscriptionTermsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD465E27552F00006E1E6C /* LicenseSubscriptionTermsCell.swift */; };
+		B4D5000000000000000000B7 /* PremiumFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD465527550376006E1E6C /* PremiumFeature.swift */; };
+		B4D5000000000000000000B8 /* ThemeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09E9643216CB14A00313AB1 /* ThemeService.swift */; };
+		B4D5000000000000000000B9 /* ServiceLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F9117521303E4C006DF0D3 /* ServiceLocator.swift */; };
+		B4D5000000000000000000C1 /* AGPageControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD46522754EEB1006E1E6C /* AGPageControl.swift */; };
+		B4D5000000000000000000C2 /* RoundRectButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = D077D5F42139774E00D3D5B3 /* RoundRectButton.swift */; };
+		B4D5000000000000000000C3 /* ThemableLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09E9647216CE5E400313AB1 /* ThemableLabel.swift */; };
+		B4D5000000000000000000C4 /* ThemableImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09E9645216CE10F00313AB1 /* ThemableImageView.swift */; };
+		B4D5000000000000000000C5 /* ThemableButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EB55269242243C1000498CC /* ThemableButton.swift */; };
+		B4D5000000000000000000C6 /* Reusable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E92753E26C67ABA007B2C80 /* Reusable.swift */; };
+		B4D5000000000000000000C7 /* UITraitEnvironment+Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E86A9B626CBB591000B395F /* UITraitEnvironment+Utils.swift */; };
+		B4D5000000000000000000C8 /* UITraitCollection+Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD464A2754E144006E1E6C /* UITraitCollection+Utils.swift */; };
+		B4D5000000000000000000C9 /* UITableView+Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E3FEFB326CD3AB60080EC03 /* UITableView+Utils.swift */; };
+		B4D5000000000000000000D1 /* FreeLicenseStateTableViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DD465827550B9F006E1E6C /* FreeLicenseStateTableViewModel.swift */; };
+		B4D5000000000000000000D2 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 659E59751BC6D82700FA2384 /* Localizable.strings */; };
+		B4D5000000000000000000D3 /* Localizable.stringsdict in Resources */ = {isa = PBXBuildFile; fileRef = 7EC35AAF230D8EC100D9B959 /* Localizable.stringsdict */; };
+		B4D5000000000000000000E4 /* IntroOfferBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000E3 /* IntroOfferBannerView.swift */; };
+		B4D5000000000000000000E5 /* IntroOfferBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000E3 /* IntroOfferBannerView.swift */; };
+		B4D5000000000000000000E6 /* IntroOfferBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000E3 /* IntroOfferBannerView.swift */; };
+		B4D5000000000000000000E8 /* LicenseProductChoiceCellLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000E7 /* LicenseProductChoiceCellLayoutTests.swift */; };
+		B4D5000000000000000000F3 /* FreeLicenseStateTableViewModelProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000F2 /* FreeLicenseStateTableViewModelProtocol.swift */; };
+		B4D5000000000000000000F4 /* FreeLicenseStateTableViewModelProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000F2 /* FreeLicenseStateTableViewModelProtocol.swift */; };
+		B4D5000000000000000000F5 /* FreeLicenseStateTableViewModelProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000F2 /* FreeLicenseStateTableViewModelProtocol.swift */; };
+		B4D5000000000000000000F7 /* ProductPickerViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000F6 /* ProductPickerViewModelTests.swift */; };
+		B4D5000000000000000000F9 /* OfferTextsViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000F8 /* OfferTextsViewModelTests.swift */; };
+		B4D5000000000000000000FB /* OfferPriceFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000FA /* OfferPriceFormatter.swift */; };
+		B4D5000000000000000000FC /* OfferPriceFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000FA /* OfferPriceFormatter.swift */; };
+		B4D5000000000000000000FD /* OfferPriceFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000FA /* OfferPriceFormatter.swift */; };
+		B4D5000000000000000000FF /* OfferPriceFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D5000000000000000000FE /* OfferPriceFormatterTests.swift */; };
+		B4D500000000000000000102 /* ActivePromotionRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000101 /* ActivePromotionRequest.swift */; };
+		B4D500000000000000000103 /* ActivePromotionRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000101 /* ActivePromotionRequest.swift */; };
+		B4D500000000000000000104 /* ActivePromotionRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000101 /* ActivePromotionRequest.swift */; };
+		B4D500000000000000000105 /* ActivePromotionRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000101 /* ActivePromotionRequest.swift */; };
+		B4D500000000000000000106 /* ActivePromotionRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000101 /* ActivePromotionRequest.swift */; };
+		B4D500000000000000000107 /* ActivePromotionRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000101 /* ActivePromotionRequest.swift */; };
+		B4D500000000000000000108 /* ActivePromotionRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000101 /* ActivePromotionRequest.swift */; };
+		B4D50000000000000000010A /* ActivePromotionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000109 /* ActivePromotionParser.swift */; };
+		B4D50000000000000000010B /* ActivePromotionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000109 /* ActivePromotionParser.swift */; };
+		B4D50000000000000000010C /* ActivePromotionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000109 /* ActivePromotionParser.swift */; };
+		B4D50000000000000000010D /* ActivePromotionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000109 /* ActivePromotionParser.swift */; };
+		B4D50000000000000000010E /* ActivePromotionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000109 /* ActivePromotionParser.swift */; };
+		B4D50000000000000000010F /* ActivePromotionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000109 /* ActivePromotionParser.swift */; };
+		B4D500000000000000000110 /* ActivePromotionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000109 /* ActivePromotionParser.swift */; };
+		B4D500000000000000000112 /* PromotionCampaign.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000111 /* PromotionCampaign.swift */; };
+		B4D500000000000000000113 /* PromotionCampaign.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000111 /* PromotionCampaign.swift */; };
+		B4D500000000000000000114 /* PromotionCampaign.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000111 /* PromotionCampaign.swift */; };
+		B4D500000000000000000116 /* PromotionServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000115 /* PromotionServiceProtocol.swift */; };
+		B4D500000000000000000117 /* PromotionServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000115 /* PromotionServiceProtocol.swift */; };
+		B4D500000000000000000118 /* PromotionServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000115 /* PromotionServiceProtocol.swift */; };
+		B4D50000000000000000011A /* PromotionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000119 /* PromotionService.swift */; };
+		B4D50000000000000000011B /* PromotionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000119 /* PromotionService.swift */; };
+		B4D50000000000000000011C /* PromotionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D500000000000000000119 /* PromotionService.swift */; };
 		C09179BCAD41E7533CA9B833 /* CustomTabBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFBB1CE2F27A255132E5E0F9 /* CustomTabBarView.swift */; };
 		C230008F30675255C14BCC41 /* UIColorUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F9116D212FFCD6006DF0D3 /* UIColorUtils.swift */; };
 		C23032179D836CE21967D1C2 /* String+Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0CDAEA42191C9540028001B /* String+Utils.swift */; };
@@ -2712,16 +2735,6 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		B4D5000000000000000000FA /* OfferPriceFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfferPriceFormatter.swift; sourceTree = "<group>"; };
-		B4D5000000000000000000FE /* OfferPriceFormatterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfferPriceFormatterTests.swift; sourceTree = "<group>"; };
-		B4D5000000000000000000F8 /* OfferTextsViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfferTextsViewModelTests.swift; sourceTree = "<group>"; };
-		B4D5000000000000000000F2 /* FreeLicenseStateTableViewModelProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeLicenseStateTableViewModelProtocol.swift; sourceTree = "<group>"; };
-		B4D5000000000000000000F6 /* ProductPickerViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductPickerViewModelTests.swift; sourceTree = "<group>"; };
-		B4D5000000000000000000E7 /* LicenseProductChoiceCellLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicenseProductChoiceCellLayoutTests.swift; sourceTree = "<group>"; };
-		B4D5000000000000000000E3 /* IntroOfferBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroOfferBannerView.swift; sourceTree = "<group>"; };
-		B4D500000000000000000001 /* IntroOfferInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroOfferInfo.swift; sourceTree = "<group>"; };
-		B4D500000000000000000002 /* IntroOfferInfoBuilderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroOfferInfoBuilderTests.swift; sourceTree = "<group>"; };
-		B4D500000000000000000003 /* FreeLicenseStateTableViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeLicenseStateTableViewModelTests.swift; sourceTree = "<group>"; };
 		11F35291588C066F35B610E1 /* ConnectivityAssistWarningController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectivityAssistWarningController.swift; sourceTree = "<group>"; };
 		24037B0525874F7000C4F195 /* DNSSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNSSettings.swift; sourceTree = "<group>"; };
 		240718E928DDC6FC00BFC6C8 /* OpenYouTubePlayerControllerParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenYouTubePlayerControllerParser.swift; sourceTree = "<group>"; };
@@ -4024,6 +4037,21 @@
 		B2C7275E2716AC6300A37BA3 /* Tunnel-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Tunnel-Bridging-Header.h"; sourceTree = "<group>"; };
 		B2C8E9772716E4AD00ACDED8 /* PurchaseAssistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseAssistant.swift; sourceTree = "<group>"; };
 		B2C8E9982716FDB300ACDED8 /* AdGuardDependencies.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AdGuardDependencies.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B4D500000000000000000001 /* IntroOfferInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroOfferInfo.swift; sourceTree = "<group>"; };
+		B4D500000000000000000002 /* IntroOfferInfoBuilderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroOfferInfoBuilderTests.swift; sourceTree = "<group>"; };
+		B4D500000000000000000003 /* FreeLicenseStateTableViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeLicenseStateTableViewModelTests.swift; sourceTree = "<group>"; };
+		B4D5000000000000000000E3 /* IntroOfferBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroOfferBannerView.swift; sourceTree = "<group>"; };
+		B4D5000000000000000000E7 /* LicenseProductChoiceCellLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicenseProductChoiceCellLayoutTests.swift; sourceTree = "<group>"; };
+		B4D5000000000000000000F2 /* FreeLicenseStateTableViewModelProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeLicenseStateTableViewModelProtocol.swift; sourceTree = "<group>"; };
+		B4D5000000000000000000F6 /* ProductPickerViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductPickerViewModelTests.swift; sourceTree = "<group>"; };
+		B4D5000000000000000000F8 /* OfferTextsViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfferTextsViewModelTests.swift; sourceTree = "<group>"; };
+		B4D5000000000000000000FA /* OfferPriceFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfferPriceFormatter.swift; sourceTree = "<group>"; };
+		B4D5000000000000000000FE /* OfferPriceFormatterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfferPriceFormatterTests.swift; sourceTree = "<group>"; };
+		B4D500000000000000000101 /* ActivePromotionRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivePromotionRequest.swift; sourceTree = "<group>"; };
+		B4D500000000000000000109 /* ActivePromotionParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivePromotionParser.swift; sourceTree = "<group>"; };
+		B4D500000000000000000111 /* PromotionCampaign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromotionCampaign.swift; sourceTree = "<group>"; };
+		B4D500000000000000000115 /* PromotionServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromotionServiceProtocol.swift; sourceTree = "<group>"; };
+		B4D500000000000000000119 /* PromotionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromotionService.swift; sourceTree = "<group>"; };
 		BFBB1CE2F27A255132E5E0F9 /* CustomTabBarView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CustomTabBarView.swift; sourceTree = "<group>"; };
 		C231D3CF4A743835726A0C26 /* YoutubePlayerController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = YoutubePlayerController.swift; sourceTree = "<group>"; };
 		C2325E02A9A9579A8947440B /* YouTubeAdsJsResult.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = YouTubeAdsJsResult.swift; sourceTree = "<group>"; };
@@ -4740,6 +4768,16 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		B4D500000000000000000100 /* Promotion */ = {
+			isa = PBXGroup;
+			children = (
+				B4D500000000000000000111 /* PromotionCampaign.swift */,
+				B4D500000000000000000115 /* PromotionServiceProtocol.swift */,
+				B4D500000000000000000119 /* PromotionService.swift */,
+			);
+			path = Promotion;
+			sourceTree = "<group>";
+		};
 		240F6F302732C11E00FD5430 /* ImportSettingsTests */ = {
 			isa = PBXGroup;
 			children = (
@@ -6625,6 +6663,7 @@
 		7EB2F93E23F2B64400F9A544 /* Parsers */ = {
 			isa = PBXGroup;
 			children = (
+				B4D500000000000000000109 /* ActivePromotionParser.swift */,
 				7EB2F93F23F2B64400F9A544 /* ParserProtocol.swift */,
 				7EB2F95723F2C28E00F9A544 /* SuccessFailureParser.swift */,
 				240C3ADC274650BC00CD10B3 /* AdServicesAttributionRecordsParser.swift */,
@@ -6636,6 +6675,7 @@
 		7EB2F94123F2B64400F9A544 /* Requests */ = {
 			isa = PBXGroup;
 			children = (
+				B4D500000000000000000101 /* ActivePromotionRequest.swift */,
 				7EB2F94223F2B64400F9A544 /* RequestProtocol.swift */,
 				7EB2F94F23F2B7C700F9A544 /* SendFeedbackRequest.swift */,
 				24DB3DBD2745443D0038627C /* AdServicesAttributionRecordsRequest.swift */,
@@ -7266,6 +7306,7 @@
 		D0F9117421303E00006DF0D3 /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				B4D500000000000000000100 /* Promotion */,
 				EEAB4A96854ABBED37F48A87 /* ConnectivityAssistWarningService.swift */,
 				B2673DE1271740C600E04747 /* SettingsResetService.swift */,
 				B2673DD427173E0F00E04747 /* DomainParserService.swift */,
@@ -8141,7 +8182,7 @@
 				7E2522122408201700743648 /* XCRemoteSwiftPackageReference "lottie-ios" */,
 				D02CF39025270B2200F6EF14 /* XCRemoteSwiftPackageReference "Setapp-framework" */,
 				7ECAA27A257E4AAD004DA0D3 /* XCRemoteSwiftPackageReference "Zip" */,
-				A5E0261A261E31FA00198396 /* XCRemoteSwiftPackageReference "core.dns-libs" */,
+				A5E0261A261E31FA00198396 /* XCRemoteSwiftPackageReference "dns-libs" */,
 				D08C5D98268C93B30074DE1D /* XCRemoteSwiftPackageReference "SQLite.swift" */,
 				7EF5C55E26C269D6001851D6 /* XCRemoteSwiftPackageReference "sentry-cocoa" */,
 			);
@@ -8874,6 +8915,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B4D500000000000000000102 /* ActivePromotionRequest.swift in Sources */,
+				B4D50000000000000000010A /* ActivePromotionParser.swift in Sources */,
+				B4D500000000000000000112 /* PromotionCampaign.swift in Sources */,
+				B4D500000000000000000116 /* PromotionServiceProtocol.swift in Sources */,
+				B4D50000000000000000011A /* PromotionService.swift in Sources */,
 				B4D5000000000000000000FC /* OfferPriceFormatter.swift in Sources */,
 				B4D5000000000000000000F4 /* FreeLicenseStateTableViewModelProtocol.swift in Sources */,
 				B4D5000000000000000000E5 /* IntroOfferBannerView.swift in Sources */,
@@ -9265,6 +9311,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B4D500000000000000000103 /* ActivePromotionRequest.swift in Sources */,
+				B4D50000000000000000010B /* ActivePromotionParser.swift in Sources */,
 				B4D5000000000000000000A2 /* IntroOfferInfo.swift in Sources */,
 				7EE8AC1926C595F00070D477 /* ThemeMode.swift in Sources */,
 				2408A8A92747ED4500D2D1DE /* HttpRequestService.swift in Sources */,
@@ -9386,6 +9434,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B4D500000000000000000104 /* ActivePromotionRequest.swift in Sources */,
+				B4D50000000000000000010C /* ActivePromotionParser.swift in Sources */,
+				B4D500000000000000000113 /* PromotionCampaign.swift in Sources */,
+				B4D500000000000000000117 /* PromotionServiceProtocol.swift in Sources */,
+				B4D50000000000000000011B /* PromotionService.swift in Sources */,
 				B4D5000000000000000000FB /* OfferPriceFormatter.swift in Sources */,
 				B4D5000000000000000000F3 /* FreeLicenseStateTableViewModelProtocol.swift in Sources */,
 				B4D5000000000000000000E4 /* IntroOfferBannerView.swift in Sources */,
@@ -9778,6 +9831,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B4D500000000000000000105 /* ActivePromotionRequest.swift in Sources */,
+				B4D50000000000000000010D /* ActivePromotionParser.swift in Sources */,
+				B4D500000000000000000114 /* PromotionCampaign.swift in Sources */,
+				B4D500000000000000000118 /* PromotionServiceProtocol.swift in Sources */,
+				B4D50000000000000000011C /* PromotionService.swift in Sources */,
 				B4D5000000000000000000FF /* OfferPriceFormatterTests.swift in Sources */,
 				B4D5000000000000000000FD /* OfferPriceFormatter.swift in Sources */,
 				B4D5000000000000000000F9 /* OfferTextsViewModelTests.swift in Sources */,
@@ -10191,6 +10249,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B4D500000000000000000106 /* ActivePromotionRequest.swift in Sources */,
+				B4D50000000000000000010E /* ActivePromotionParser.swift in Sources */,
 				B4D5000000000000000000A5 /* IntroOfferInfo.swift in Sources */,
 				2408A8922747E55100D2D1DE /* RequestSender.swift in Sources */,
 				D0A23547271ED4AE00CE1730 /* DnsProvidersManagerProtocol+ServerName.swift in Sources */,
@@ -10942,6 +11002,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B4D500000000000000000107 /* ActivePromotionRequest.swift in Sources */,
+				B4D50000000000000000010F /* ActivePromotionParser.swift in Sources */,
 				B4D5000000000000000000A6 /* IntroOfferInfo.swift in Sources */,
 				2408A8CC2747F44A00D2D1DE /* RequestFactory.swift in Sources */,
 				B2673DF3271750B300E04747 /* ThemeMode.swift in Sources */,
@@ -11021,6 +11083,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B4D500000000000000000108 /* ActivePromotionRequest.swift in Sources */,
+				B4D500000000000000000110 /* ActivePromotionParser.swift in Sources */,
 				B4D5000000000000000000A7 /* IntroOfferInfo.swift in Sources */,
 				B2673E51271753D300E04747 /* ADProductInfo.m in Sources */,
 				B2673E422717535D00E04747 /* PreloadedFilesManager.swift in Sources */,
@@ -12979,14 +13043,13 @@
 				CODE_SIGN_ENTITLEMENTS = SafariWebExtension/SafariWebExtension.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = TC3Q7MAJXF;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"DEBUG=1",
 					"$(inherited)",
 				);
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = SafariWebExtension/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "AdGuard Safari Web Extension";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -12996,7 +13059,6 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				OTHER_LDFLAGS = (
@@ -13031,11 +13093,10 @@
 				CODE_SIGN_ENTITLEMENTS = SafariWebExtension/SafariWebExtension.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Distribution";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = TC3Q7MAJXF;
 				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = TC3Q7MAJXF;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = SafariWebExtension/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "AdGuard Safari Web Extension";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -13045,7 +13106,6 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
 				MTL_FAST_MATH = YES;
 				OTHER_LDFLAGS = (
 					"-framework",
@@ -13080,14 +13140,13 @@
 				CODE_SIGN_ENTITLEMENTS = AdguardPro/ProSafariWebExtension.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = TC3Q7MAJXF;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"DEBUG=1",
 					"$(inherited)",
 				);
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = SafariWebExtension/ProSafariWebExtensionInfo.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "AdGuard Pro Safari Web Extension";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -13097,7 +13156,6 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				OTHER_LDFLAGS = (
@@ -13132,11 +13190,10 @@
 				CODE_SIGN_ENTITLEMENTS = AdguardPro/ProSafariWebExtension.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Distribution";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = TC3Q7MAJXF;
 				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = TC3Q7MAJXF;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = SafariWebExtension/ProSafariWebExtensionInfo.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "AdGuard Pro Safari Web Extension";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -13146,7 +13203,6 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
 				MTL_FAST_MATH = YES;
 				OTHER_LDFLAGS = (
 					"-framework",
@@ -14712,7 +14768,7 @@
 				version = 8.37.0;
 			};
 		};
-		A5E0261A261E31FA00198396 /* XCRemoteSwiftPackageReference "core.dns-libs" */ = {
+		A5E0261A261E31FA00198396 /* XCRemoteSwiftPackageReference "dns-libs" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "core.dns-libs";
 			requirement = {
@@ -14761,17 +14817,17 @@
 		};
 		A5E02630261E330900198396 /* AGDnsProxy */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = A5E0261A261E31FA00198396 /* XCRemoteSwiftPackageReference "core.dns-libs" */;
+			package = A5E0261A261E31FA00198396 /* XCRemoteSwiftPackageReference "dns-libs" */;
 			productName = AGDnsProxy;
 		};
 		A5E02636261E336100198396 /* AGDnsProxy */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = A5E0261A261E31FA00198396 /* XCRemoteSwiftPackageReference "core.dns-libs" */;
+			package = A5E0261A261E31FA00198396 /* XCRemoteSwiftPackageReference "dns-libs" */;
 			productName = AGDnsProxy;
 		};
 		B29D5393270D1D9E0045CB16 /* AGDnsProxy */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = A5E0261A261E31FA00198396 /* XCRemoteSwiftPackageReference "core.dns-libs" */;
+			package = A5E0261A261E31FA00198396 /* XCRemoteSwiftPackageReference "dns-libs" */;
 			productName = AGDnsProxy;
 		};
 		B2C727612716AFA300A37BA3 /* Sentry */ = {

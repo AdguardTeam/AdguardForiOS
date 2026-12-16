@@ -2,19 +2,19 @@
 # yarn lockfile v1
 
 
-"@adguard/agtree@^3.2.2":
-  version "3.2.2"
-  resolved "https://registry.yarnpkg.com/@adguard/agtree/-/agtree-3.2.2.tgz#e31d421897fed24d4ca4332dfb7ffe5aad63cfaa"
-  integrity sha512-Z0Z+zMf6POCG64BUK5Iif36pAj09vMNT3qZruiUj631EDDo3hiVBHTg9kBG62Qp+94zjO/QrAiKKTilN47cfwg==
+"@adguard/agtree@4.4.0":
+  version "4.4.0"
+  resolved "https://registry.yarnpkg.com/@adguard/agtree/-/agtree-4.4.0.tgz#99934d515d14e0948fe87ff6232dfde7d64eb92f"
+  integrity sha512-AohAFfgkPlbvFKif0x3UQJDOM5CmnBgL6lDX/OTDuWqDWnDM0oa4i54lINq4omO9dsXOtySkc1fogyVTQYCS8w==
   dependencies:
     "@adguard/css-tokenizer" "^1.2.0"
     camelcase-keys "^7.0.2"
     clone-deep "^4.0.1"
+    glob-to-regexp "^0.4.1"
     is-ip "3.1.0"
     json5 "^2.2.3"
     sprintf-js "^1.1.3"
-    tldts "^5.7.112"
-    xregexp "^5.1.1"
+    tldts "7.0.32"
     zod "3.24.4"
 
 "@adguard/assistant@4.3.68":
@@ -27,27 +27,27 @@
   resolved "https://registry.yarnpkg.com/@adguard/css-tokenizer/-/css-tokenizer-1.2.0.tgz#edc72c297243a0514a2aa4a4c4d4b9327b0697eb"
   integrity sha512-cUj5j/AU5z/T4//5M6KnIJBpykAY4QbDsoiQ2DaWX/r2XkepMkTb8DhIbUHJD/QLGEyLeQLpi+nlxAgf4NTRRQ==
 
-"@adguard/extended-css@2.1.1":
-  version "2.1.1"
-  resolved "https://registry.yarnpkg.com/@adguard/extended-css/-/extended-css-2.1.1.tgz#53677a310cf39259f54dfce79b692b0a327a8bb7"
-  integrity sha512-TsHZ20oUWhbtrzQ4w70B96oHkGBIUZg2FdMfkq4StGfLmXQb+kI7fQb6BtXP2D0bvraIHMq6/mtKExglDJ9vsg==
+"@adguard/extended-css@2.3.0":
+  version "2.3.0"
+  resolved "https://registry.yarnpkg.com/@adguard/extended-css/-/extended-css-2.3.0.tgz#df346a3e3c8fbaa474b6bf7e234384b90581cb36"
+  integrity sha512-NK4py7MZQiVmhObTfsGdLaIwpcnGoWGz6aAivuN8vntR0MtOrBhRnv/jVUUl+C20D+xOr9gfY6ZlzMWEP1PPsQ==
 
-"@adguard/safari-extension@4.1.0":
-  version "4.1.0"
-  resolved "https://registry.yarnpkg.com/@adguard/safari-extension/-/safari-extension-4.1.0.tgz#f0805f22e4c0add417310f0949da5fc9959cc239"
-  integrity sha512-YIcZFjEGMA2moes0vMoDPnHe3iad3ifHcUML93fur0zMR5YvORe35vmmf9bNDxlpNP/1Hzkwfy6RakkoE/Rbsg==
+"@adguard/safari-extension@4.3.4":
+  version "4.3.4"
+  resolved "https://registry.yarnpkg.com/@adguard/safari-extension/-/safari-extension-4.3.4.tgz#aca895bcf561e6c9023b845be5b4943a00d478b2"
+  integrity sha512-KwztulgbAKrCIm18ij6+hoXysH/chdP5xLKjKU1bS3g4ZsWQENw5z1YvACuDFJbFPkV6XMVR1RG7VzI88Vxmug==
   dependencies:
-    "@adguard/extended-css" "2.1.1"
-    "@adguard/scriptlets" "2.2.9"
+    "@adguard/extended-css" "2.3.0"
+    "@adguard/scriptlets" "2.6.0"
 
-"@adguard/scriptlets@2.2.9":
-  version "2.2.9"
-  resolved "https://registry.yarnpkg.com/@adguard/scriptlets/-/scriptlets-2.2.9.tgz#5ade873269aee425a8e3ff78d48dbf95258555fb"
-  integrity sha512-q3hHnjy7RKbRWa6HJ4zIOjUjtIV2myB1nQOrpTk39DrTde9cgpV5avQxl1msWhdeq/KvXh8dG8+yJSfesjcDQg==
+"@adguard/scriptlets@2.6.0":
+  version "2.6.0"
+  resolved "https://registry.yarnpkg.com/@adguard/scriptlets/-/scriptlets-2.6.0.tgz#add54f0f939da1cc86ed988afb737986a3fb4b53"
+  integrity sha512-XPvhyooHC3MqQG7NZS/NZYHnneAFHGnmxo5KxK3ec1AJHHCrODZ4fjhFDqSC22aKyDTqJBQ0E0I2r2SSb+Vi2g==
   dependencies:
-    "@adguard/agtree" "^3.2.2"
-    "@types/trusted-types" "^2.0.7"
-    js-yaml "^3.14.1"
+    "@adguard/agtree" "4.4.0"
+    "@types/trusted-types" "2.0.7"
+    js-yaml "3.14.1"
 
 "@adguard/translate@1.0.2":
   version "1.0.2"
@@ -1384,13 +1384,6 @@
     core-js-pure "^3.15.0"
     regenerator-runtime "^0.13.4"
 
-"@babel/runtime-corejs3@^7.26.9":
-  version "7.28.0"
-  resolved "https://registry.yarnpkg.com/@babel/runtime-corejs3/-/runtime-corejs3-7.28.0.tgz#4d9938897f5a9aaa9e5f99408a4bf86daba40ec1"
-  integrity sha512-nlIXnSqLcBij8K8TtkxbBJgfzfvi75V1pAKSM7dUXejGw12vJAqez74jZrHTsJ3Z+Aczc5Q/6JgNjKRMsVU44g==
-  dependencies:
-    core-js-pure "^3.43.0"
-
 "@babel/runtime@^7.10.2", "@babel/runtime@^7.11.2", "@babel/runtime@^7.14.6", "@babel/runtime@^7.8.4":
   version "7.14.6"
   resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.14.6.tgz#535203bc0892efc7dec60bdc27b2ecf6e409062d"
@@ -2220,7 +2213,7 @@
   resolved "https://registry.yarnpkg.com/@types/tough-cookie/-/tough-cookie-4.0.5.tgz#cb6e2a691b70cb177c6e3ae9c1d2e8b2ea8cd304"
   integrity sha512-/Ad8+nIOV7Rl++6f1BdKxFSMgmoqEoYbHRpPcx3JEfv8VRsQe9Z4mCXeJBzxs7mbHY/XOZZuXlRNfhpVPbs6ZA==
 
-"@types/trusted-types@^2.0.7":
+"@types/trusted-types@2.0.7":
   version "2.0.7"
   resolved "https://registry.yarnpkg.com/@types/trusted-types/-/trusted-types-2.0.7.tgz#baccb07a970b91707df3a3e8ba6896c57ead2d11"
   integrity sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==
@@ -3401,11 +3394,6 @@ core-js-pure@^3.15.0:
   version "3.15.2"
   resolved "https://registry.yarnpkg.com/core-js-pure/-/core-js-pure-3.15.2.tgz#c8e0874822705f3385d3197af9348f7c9ae2e3ce"
   integrity sha512-D42L7RYh1J2grW8ttxoY1+17Y4wXZeKe7uyplAI3FkNQyI5OgBIAjUfFiTPfL1rs0qLpxaabITNbjKl1Sp82tA==
-
-core-js-pure@^3.43.0:
-  version "3.44.0"
-  resolved "https://registry.yarnpkg.com/core-js-pure/-/core-js-pure-3.44.0.tgz#6e9d6c128c8b967c5eac4f181c2b654d85c28090"
-  integrity sha512-gvMQAGB4dfVUxpYD0k3Fq8J+n5bB6Ytl15lqlZrOIXFzxOhtPaObfkQGHtMRdyjIf7z2IeNULwi1jEwyS+ltKQ==
 
 cosmiconfig@^6.0.0:
   version "6.0.0"
@@ -5489,7 +5477,7 @@ jest@^29.7.0:
   resolved "https://registry.yarnpkg.com/js-tokens/-/js-tokens-4.0.0.tgz#19203fb59991df98e3a287050d4647cdeaf32499"
   integrity sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==
 
-js-yaml@^3.13.1, js-yaml@^3.14.1:
+js-yaml@3.14.1, js-yaml@^3.13.1:
   version "3.14.1"
   resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-3.14.1.tgz#dae812fdb3825fa306609a8717383c50c36a0537"
   integrity sha512-okMH7OXXJ7YrN9Ok3/SXrnu4iX9yOk+25nqX4imS2npuvTYDmo/QEZoqwZkYaIDk3jVvBOTOIEgEhaLOynBS9g==
@@ -7616,17 +7604,17 @@ text-table@^0.2.0:
   resolved "https://registry.yarnpkg.com/text-table/-/text-table-0.2.0.tgz#7f5ee823ae805207c00af2df4a84ec3fcfa570b4"
   integrity sha1-f17oI66AUgfACvLfSoTsP8+lcLQ=
 
-tldts-core@^5.7.112:
-  version "5.7.112"
-  resolved "https://registry.yarnpkg.com/tldts-core/-/tldts-core-5.7.112.tgz#168459aa79495f5d46407a685a7a9f0cdc9a272b"
-  integrity sha512-mutrEUgG2sp0e/MIAnv9TbSLR0IPbvmAImpzqul5O/HJ2XM1/I1sajchQ/fbj0fPdA31IiuWde8EUhfwyldY1Q==
+tldts-core@^7.0.32:
+  version "7.6.6"
+  resolved "https://registry.yarnpkg.com/tldts-core/-/tldts-core-7.6.6.tgz#90bcf0168fe33db45403c580a19ea779b61f5a71"
+  integrity sha512-WcgEuYSUY9eVtmGxUBFaKiTsjagUcZnyJJQMcP8db+s4jVItviIr6xScEoXHYrncORvePkWp+1r2jINTAJ/v4g==
 
-tldts@^5.7.112:
-  version "5.7.112"
-  resolved "https://registry.yarnpkg.com/tldts/-/tldts-5.7.112.tgz#f3d7a5ade3ee09a48a1ecb4f05f04335b0787c84"
-  integrity sha512-6VSJ/C0uBtc2PQlLsp4IT8MIk2UUh6qVeXB1HZtK+0HiXlAPzNcfF3p2WM9RqCO/2X1PIa4danlBLPoC2/Tc7A==
+tldts@7.0.32:
+  version "7.0.32"
+  resolved "https://registry.yarnpkg.com/tldts/-/tldts-7.0.32.tgz#0409c900beabfcc5086c356edbc4d2bd3ecf82f9"
+  integrity sha512-5eDV0tK2NhLAAqBeXDAQ36+EwuStd1HbsSOnGsp+JbExITnExcALLL5M1kTH8gjDYN5QvwmUWimE3GoMZ2A7xQ==
   dependencies:
-    tldts-core "^5.7.112"
+    tldts-core "^7.0.32"
 
 tmpl@1.0.5:
   version "1.0.5"
@@ -8126,13 +8114,6 @@ xmldoc@^1.1.2:
   integrity sha512-ruPC/fyPNck2BD1dpz0AZZyrEwMOrWTO5lDdIXS91rs3wtm4j+T8Rp2o+zoOYkkAxJTZRPOSnOGei1egoRmKMQ==
   dependencies:
     sax "^1.2.1"
-
-xregexp@^5.1.1:
-  version "5.1.2"
-  resolved "https://registry.yarnpkg.com/xregexp/-/xregexp-5.1.2.tgz#ae4979868313d2f4dc4da9ab31ff5c2352fb969e"
-  integrity sha512-6hGgEMCGhqCTFEJbqmWrNIPqfpdirdGWkqshu7fFZddmTSfgv5Sn9D2SaKloR79s5VUiUlpwzg3CM3G6D3VIlw==
-  dependencies:
-    "@babel/runtime-corejs3" "^7.26.9"
 
 xstate@^4.23.0:
   version "4.23.0"

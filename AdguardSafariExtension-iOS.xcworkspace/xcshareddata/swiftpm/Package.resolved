@@ -32,8 +32,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/AdguardTeam/SafariConverterLib",
       "state" : {
-        "revision" : "175c4b8136d07567b1ea2ca007b1002981db807c",
-        "version" : "4.3.2"
+        "revision" : "44a3ba4a78f8fa6876e307b8aef3e2ae481f71b8",
+        "version" : "4.3.4"
       }
     },
     {
